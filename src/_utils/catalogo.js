@@ -8,9 +8,10 @@ const slugify = require("./slugify");
 
 const DIR = path.join(__dirname, "..", "propiedades");
 
-// Campos que sólo sirven para administrar el catálogo. No se envían al
-// navegador en el JSON de las páginas de área (ALL_DATA).
-const CMS_FIELDS = ["slug", "orden", "datePosted"];
+// Campos que el filtro del navegador no usa (administración del catálogo y
+// el código de referencia). No se envían en el JSON de las páginas de área
+// (ALL_DATA).
+const CMS_FIELDS = ["slug", "orden", "datePosted", "codigo"];
 
 // URL de respaldo para un archivo sin `slug`: la misma fórmula de siempre.
 // La validación del build (validar.js) lo marca como error: sin slug fijo la URL
