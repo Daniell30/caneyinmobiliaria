@@ -32,6 +32,12 @@ Netlify (no hay que crear variables de entorno en Netlify).
 
 1. Abre este enlace (el botón oficial de Sveltia):
    https://deploy.workers.cloudflare.com/?url=https://github.com/sveltia/sveltia-cms-additions/tree/main/templates/cloudflare
+   **Ojo:** si Cloudflare te pide iniciar sesión, al terminar vuelve a abrir
+   el enlace; a veces te deja en el inicio en vez de en el botón. La pantalla
+   correcta copia `sveltia-cms-additions` y tiene un campo **ADMIN_SECRET**.
+   Si ves `Daniell30/caneyinmobiliaria`, «Build command» o «Select a
+   repository», estás en otra pantalla: **no pulses Deploy**, sal y abre el
+   enlace de nuevo.
 2. Cloudflare te pide conectar tu cuenta de GitHub: acepta. Va a crear un
    repositorio pequeño en tu cuenta con el código del servicio (así recibe
    actualizaciones).
