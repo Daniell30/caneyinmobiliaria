@@ -12,7 +12,7 @@ backend:
   # Inicio de sesión con usuario y contraseña (Sveltia CMS Additions, en la
   # cuenta de Cloudflare del dueño). base_url es la dirección de ese servicio.
   auth_type: additions
-  base_url: https://PENDIENTE-DIRECCION-DEL-WORKER.workers.dev
+  base_url: https://sveltia-cms-additions.caneyinmobiliaria.workers.dev
   commit_messages:
     create: "Panel: agregar propiedad {{slug}}"
     update: "Panel: editar propiedad {{slug}}"
