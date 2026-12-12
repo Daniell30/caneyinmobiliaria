@@ -4,7 +4,6 @@
 // pasan por aquí; scripts/catalogo.py replica exactamente el mismo orden.
 const fs = require("fs");
 const path = require("path");
-const slugify = require("./slugify");
 
 const DIR = path.join(__dirname, "..", "propiedades");
 
@@ -12,11 +11,6 @@ const DIR = path.join(__dirname, "..", "propiedades");
 // el código de referencia). No se envían en el JSON de las páginas de área
 // (ALL_DATA).
 const CMS_FIELDS = ["slug", "orden", "datePosted", "codigo"];
-
-// URL de respaldo para un archivo sin `slug`: la misma fórmula de siempre.
-// La validación del build (validar.js) lo marca como error: sin slug fijo la URL
-// vuelve a depender del título.
-const fallbackSlug = p => `${slugify(p.title || "")}-${slugify(p.sector || p.area || "")}`;
 
 const ordenOf = p => (typeof p.orden === "number" ? p.orden : 0);
 const cmp = (a, b) => (a < b ? -1 : a > b ? 1 : 0);
@@ -29,24 +23,32 @@ function compare(a, b) {
     || cmp(a.slug, b.slug);
 }
 
-// [{ file, data }] tal como están en disco, en orden alfabético de archivo.
+// [{ file, data }] en orden alfabético de archivo. Un `slug` vacío toma el
+// nombre del archivo: es la URL fija, y el panel /admin crea el archivo con
+// ese nombre sin poder escribir el campo.
 function readFiles() {
   return fs.readdirSync(DIR)
     .filter(f => f.endsWith(".json"))
     .sort()
     .map(f => {
+      let data;
       try {
-        return { file: f, data: JSON.parse(fs.readFileSync(path.join(DIR, f), "utf-8")) };
+        data = JSON.parse(fs.readFileSync(path.join(DIR, f), "utf-8"));
       } catch (err) {
         throw new Error(`src/propiedades/${f}: JSON inválido (${err.message})`);
       }
+      if (!String(data.slug || "").trim()) data.slug = f.replace(/\.json$/, "");
+      return { file: f, data };
     });
 }
 
-// Completa el slug que falte y devuelve las propiedades en el orden del sitio.
+// Completa lo que una propiedad creada en el panel deja vacío (el código
+// interno es su código de referencia; sus fotos van en propiedades/<slug>/)
+// y devuelve las propiedades en el orden del sitio.
 function prepare(props) {
   for (const p of props) {
-    if (!String(p.slug || "").trim()) p.slug = fallbackSlug(p);
+    if (!String(p.filename || "").trim() && String(p.codigo || "").trim()) p.filename = p.codigo;
+    if (!String(p.folder || "").trim()) p.folder = `propiedades/${p.slug}`;
   }
   return props.sort(compare);
 }

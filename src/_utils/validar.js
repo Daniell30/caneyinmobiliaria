@@ -32,10 +32,8 @@ function validateCatalog({ files = readFiles(), imgRoot = IMG_ROOT } = {}) {
   for (const { file, data: p } of files) {
     const at = `src/propiedades/${file}`;
     where.set(p, at);
-    const slug = p.slug;
-    if (!S(slug).trim()) {
-      errors.push(`${at}: falta 'slug' (la URL fija de la ficha)`);
-    } else if (typeof slug !== "string" || !SLUG.test(slug)) {
+    const slug = p.slug;   // readFiles() ya puso el nombre del archivo si venía vacío
+    if (typeof slug !== "string" || !SLUG.test(slug)) {
       errors.push(`${at}: 'slug' debe ir en minúsculas, con números y guiones — recibido '${slug}'`);
     } else if (file !== `${slug}.json`) {
       errors.push(`${at}: 'slug' es '${slug}' pero el archivo se llama ${file}. El slug es la URL `
