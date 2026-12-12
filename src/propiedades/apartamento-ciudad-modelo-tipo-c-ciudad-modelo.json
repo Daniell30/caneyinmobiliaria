@@ -3,11 +3,11 @@
   "orden": 30,
   "datePosted": "2025-08-31",
   "codigo": "SC0004",
-  "filename": "TerrazasC",
   "title": "Apartamento - CIUDAD MODELO (TIPO C)",
+  "filename": "TerrazasC",
+  "area": "Santo Domingo",
   "sector": "Ciudad Modelo",
   "type": "Apartamento",
-  "area": "Santo Domingo",
   "location": "Av. Jacobo Majluta, Santo Domingo Norte",
   "price": "US$ 67,000",
   "size": "68m2",
@@ -29,5 +29,6 @@
     "5.png",
     "9.png",
     "10.png"
-  ]
+  ],
+  "description": ""
 }
