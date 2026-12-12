@@ -1,0 +1,266 @@
+# Configuración del panel /admin (Sveltia CMS).
+# Cada propiedad es un archivo src/propiedades/<slug>.json. Los campos están
+# en el MISMO orden que en esos archivos: Sveltia los guarda en el orden de
+# esta lista, así que cambiarlo reordenaría los 65 archivos al editarlos.
+# La validación del build (src/_utils/validar.js) revisa todo lo que se
+# publica; este panel no la reemplaza.
+
+backend:
+  name: github
+  repo: Daniell30/caneyinmobiliaria
+  branch: main
+  # Inicio de sesión con usuario y contraseña (Sveltia CMS Additions, en la
+  # cuenta de Cloudflare del dueño). base_url es la dirección de ese servicio.
+  auth_type: additions
+  base_url: https://PENDIENTE-DIRECCION-DEL-WORKER.workers.dev
+  commit_messages:
+    create: "Panel: agregar propiedad {{slug}}"
+    update: "Panel: editar propiedad {{slug}}"
+    delete: "Panel: borrar propiedad {{slug}}"
+    uploadMedia: "Panel: subir foto {{path}}"
+    updateMedia: "Panel: actualizar foto {{path}}"
+    deleteMedia: "Panel: borrar foto {{path}}"
+
+# Borrador → revisión → publicar: cada cambio va en su propia rama con un
+# pull request, que Netlify construye como deploy preview (y valida).
+publish_mode: editorial_workflow
+
+site_url: https://caneyinmobiliaria.com
+logo:
+  src: /css/images-caney/general/caneylogo.png
+
+# La vista previa de Sveltia no sabe dibujar las fichas del sitio; la vista
+# previa real es el deploy preview de cada borrador.
+editor:
+  preview: false
+
+# Nombres de URL y de fotos: minúsculas, sin acentos, con guiones
+# (lo mismo que exige la validación del build).
+slug:
+  encoding: ascii
+  clean_accents: true
+
+media_folder: /src/css/images-caney/propiedades
+public_folder: /css/images-caney/propiedades
+media_libraries:
+  default:
+    config:
+      slugify_filename: true
+
+collections:
+  - name: propiedades
+    label: Propiedades
+    label_singular: Propiedad
+    folder: src/propiedades
+    extension: json
+    format: json
+    # Las propiedades no se borran desde el panel: se marcan como Vendida o
+    # Alquilada. Duplicar copiaría el slug y el código de otra propiedad.
+    delete: false
+    duplicate: false
+    slug:
+      template: "{{title}}-{{sector}}"
+      editable: false
+    # Poseidonia tiene su propio formulario (más abajo).
+    filter:
+      field: slug
+      pattern: '^(?!poseidonia-proyecto-cana-bay-cana-bay$)'
+    summary: "{{codigo}} · {{title}}"
+    sortable_fields: [datePosted, codigo, title, orden]
+    preview_path: "{{slug}}"
+    fields:
+      - &slug
+        name: slug
+        label: Dirección web
+        widget: string
+        readonly: true
+        required: false
+        hint: Se crea sola al guardar por primera vez (título + sector) y ya no cambia.
+      - &orden
+        name: orden
+        label: Orden (avanzado)
+        widget: number
+        value_type: int
+        default: 0
+        hint: "0 = sale primera en su zona. Las publicadas antes de noviembre de 2026 tienen 1, 2, 3…; un número negativo la fija arriba de todas."
+      - &datePosted
+        name: datePosted
+        label: Fecha de publicación
+        widget: datetime
+        type: date
+        format: YYYY-MM-DD
+        default: "{{now}}"
+        hint: No la cambies después; para eso está «Fecha de actualización».
+      - &codigo
+        name: codigo
+        label: Código de referencia
+        widget: string
+        pattern: ['^[A-Z]{2}[0-9]{4}$', 'Dos letras mayúsculas y cuatro números, p. ej. SB0001']
+        hint: "Zona + sector + número, p. ej. SB0001 (Santo Domingo, Bella Vista). Es permanente y no puede repetirse."
+      - &title
+        name: title
+        label: Título
+        widget: string
+      - &filename
+        name: filename
+        widget: hidden
+      - &area
+        name: area
+        label: Zona del sitio
+        widget: select
+        options: [Santo Domingo, Punta Cana, Juan Dolio, Solares, Otro]
+        hint: Decide en qué página de zona aparece.
+      - &sector
+        name: sector
+        label: Sector
+        widget: string
+        hint: Escríbelo igual que las demás propiedades del sector (p. ej. «Bella Vista») para que compartan su página de zona.
+      - &type
+        name: type
+        label: Tipo
+        widget: select
+        options: [Apartamento, Penthouse, Casa, Villa, Solar, Hotel Boutique, Proyecto Residencial]
+      - &location
+        name: location
+        label: Ubicación
+        widget: string
+        hint: "Dirección o referencia, p. ej. «Bella Vista, Distrito Nacional»."
+      - &price
+        name: price
+        label: Precio
+        widget: string
+        hint: "Como en las demás, p. ej. «US$285,000» o «US$2,000 mensuales (alquiler)»."
+      - &size
+        name: size
+        label: Metraje
+        widget: string
+        required: false
+        hint: "p. ej. «160 m²»."
+      - &bedrooms
+        name: bedrooms
+        label: Habitaciones
+        widget: string
+        required: false
+      - &bathrooms
+        name: bathrooms
+        label: Baños
+        widget: string
+        required: false
+        hint: "p. ej. «2.5 baños»."
+      - &operation
+        name: operation
+        label: Operación
+        widget: select
+        options: [Venta, Alquiler]
+        required: false
+        hint: Déjalo vacío para que se deduzca del precio.
+      - &parking
+        name: parking
+        label: Parqueos
+        widget: string
+        required: false
+      - &level
+        name: level
+        label: Nivel / piso
+        widget: string
+        required: false
+      - &yearBuilt
+        name: yearBuilt
+        label: Año de construcción
+        widget: string
+        required: false
+      - &condition
+        name: condition
+        label: Condición
+        widget: string
+        required: false
+        hint: "p. ej. «Nueva», «Remodelado»."
+      - &furnished
+        name: furnished
+        label: Amueblado
+        widget: select
+        options: ["Sí", "No"]
+        required: false
+      - &status
+        name: status
+        label: Estado
+        widget: select
+        options: [Disponible, Reservado, Vendido, Alquilado]
+        required: false
+        hint: Vacío = Disponible. Para marcarla como vendida o alquilada sin borrarla, elige aquí.
+      - &updated
+        name: updated
+        label: Fecha de actualización
+        widget: string
+        required: false
+        pattern: ['^\d{4}-\d{2}-\d{2}$', 'Formato AAAA-MM-DD, p. ej. 2026-12-11']
+        hint: Opcional. Si la llenas, la ficha muestra «Actualizado» con esta fecha.
+      - &faq
+        name: faq
+        label: Preguntas frecuentes
+        label_singular: pregunta
+        widget: list
+        required: false
+        fields:
+          - { name: q, label: Pregunta, widget: string }
+          - { name: a, label: Respuesta, widget: text }
+      - &folder
+        name: folder
+        widget: hidden
+      - name: images
+        label: Fotos
+        widget: image
+        multiple: true
+        # Cada propiedad guarda sus fotos en su propia carpeta; en el archivo
+        # queda sólo el nombre de cada foto. La primera es la principal.
+        media_folder: /src/css/images-caney/propiedades/{{slug}}
+        public_folder: ""
+        hint: La primera foto es la principal. Usa las JPG de la carpeta WEBPAGE (pesan mucho menos que las PNG).
+      - &description
+        name: description
+        label: Descripción
+        widget: text
+        required: false
+        hint: "Ideal: 250 a 400 palabras. Distribución, terminaciones, el sector (parques, avenidas, colegios) y el edificio. Sólo datos reales."
+
+  # Un proyecto con varias tipologías: tipo, metraje y habitaciones son listas.
+  - name: tipologias
+    label: Proyectos con varias tipologías
+    files:
+      - name: poseidonia
+        label: POSEIDONIA - Proyecto Cana Bay
+        file: src/propiedades/poseidonia-proyecto-cana-bay-cana-bay.json
+        format: json
+        preview_path: poseidonia-proyecto-cana-bay-cana-bay
+        fields:
+          - *slug
+          - *orden
+          - *datePosted
+          - *codigo
+          - *title
+          - *filename
+          - *area
+          - *sector
+          - { name: type, label: Tipos, label_singular: tipo, widget: list, field: { name: tipo, label: Tipo, widget: string } }
+          - *location
+          - *price
+          - { name: size, label: Metrajes, label_singular: metraje, widget: list, field: { name: metraje, label: Metraje, widget: string } }
+          - { name: bedrooms, label: Habitaciones, label_singular: opción, widget: list, field: { name: habitaciones, label: Habitaciones, widget: string } }
+          - *bathrooms
+          - *operation
+          - *parking
+          - *level
+          - *yearBuilt
+          - *condition
+          - *furnished
+          - *status
+          - *updated
+          - *faq
+          - *folder
+          - name: images
+            label: Fotos
+            widget: image
+            multiple: true
+            media_folder: /src/css/images-caney/propiedades/poseidonia-proyecto-cana-bay-cana-bay
+            public_folder: ""
+          - *description
