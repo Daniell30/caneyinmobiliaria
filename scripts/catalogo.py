@@ -1,40 +1,32 @@
 """Lectura del catálogo para los scripts: un archivo JSON por propiedad en
 src/propiedades/. Gemelo de src/_utils/catalogo.js (lo que usan las
-plantillas): mismo respaldo de slug y mismo orden, para que los scripts y el
-sitio vean las propiedades exactamente igual.
+plantillas): mismos valores por defecto y mismo orden, para que los scripts y
+el sitio vean las propiedades exactamente igual.
 
     import catalogo
     props = catalogo.load_properties()
 """
-import json, os, re, unicodedata
+import json, os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIR = os.path.join(ROOT, "src", "propiedades")
 
 
-def slugify(s):
-    s = unicodedata.normalize("NFD", str(s or ""))
-    s = "".join(c for c in s if not unicodedata.combining(c)).lower()
-    s = re.sub(r"[^a-z0-9]+", "-", s)
-    return re.sub(r"(^-|-$)", "", s)
-
-
-def fallback_slug(p):
-    """URL de respaldo para un archivo sin `slug`: la fórmula de siempre."""
-    return f"{slugify(p.get('title') or '')}-{slugify(p.get('sector') or p.get('area') or '')}"
-
-
 def read_files():
-    """[(nombre de archivo, propiedad)] tal como están en disco."""
+    """[(nombre de archivo, propiedad)]. Un `slug` vacío toma el nombre del
+    archivo (lo que crea el panel /admin)."""
     out = []
     for name in sorted(os.listdir(DIR)):
         if not name.endswith(".json"):
             continue
         try:
             with open(os.path.join(DIR, name), encoding="utf-8") as fh:
-                out.append((name, json.load(fh)))
+                data = json.load(fh)
         except json.JSONDecodeError as e:
             raise SystemExit(f"ERROR: src/propiedades/{name}: JSON inválido ({e})")
+        if not str(data.get("slug") or "").strip():
+            data["slug"] = name[: -len(".json")]
+        out.append((name, data))
     return out
 
 
@@ -44,11 +36,14 @@ def _orden(p):
 
 
 def ordenar(props):
-    """Completa el slug que falte y devuelve las propiedades en el orden del
-    sitio: `orden` ascendente, luego `datePosted` más reciente, luego slug."""
+    """Completa lo que una propiedad creada en el panel deja vacío y devuelve
+    las propiedades en el orden del sitio: `orden` ascendente, luego
+    `datePosted` más reciente, luego slug."""
     for p in props:
-        if not str(p.get("slug") or "").strip():
-            p["slug"] = fallback_slug(p)
+        if not str(p.get("filename") or "").strip() and str(p.get("codigo") or "").strip():
+            p["filename"] = p["codigo"]
+        if not str(p.get("folder") or "").strip():
+            p["folder"] = f"propiedades/{p['slug']}"
     props = sorted(props, key=lambda p: p["slug"])
     props.sort(key=lambda p: str(p.get("datePosted") or ""), reverse=True)
     props.sort(key=_orden)

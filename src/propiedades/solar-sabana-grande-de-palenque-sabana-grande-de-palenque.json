@@ -2,6 +2,7 @@
   "slug": "solar-sabana-grande-de-palenque-sabana-grande-de-palenque",
   "orden": 47,
   "datePosted": "2025-08-31",
+  "codigo": "OS0001",
   "title": "Solar - Sabana Grande de Palenque",
   "filename": "SolarSabanaGrandePalenque",
   "area": "Solares",
@@ -21,7 +22,7 @@
   "status": "",
   "updated": "",
   "faq": [],
-  "folder": "solares/san-cristobal-solar",
+  "folder": "propiedades/solar-sabana-grande-de-palenque-sabana-grande-de-palenque",
   "images": [
     "1.png"
   ],

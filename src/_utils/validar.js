@@ -10,10 +10,12 @@ const { readFiles, prepare } = require("./catalogo");
 
 const IMG_ROOT = path.join(__dirname, "..", "css", "images-caney");
 const VALID_STATUS = ["Alquilado", "Disponible", "Reservado", "Vendido"];
-const REQUIRED = ["title", "filename", "area", "sector", "type", "folder"];
+const REQUIRED = ["title", "codigo", "filename", "area", "sector", "type", "folder"];
 const BAD_NAME = /[ ()]|[A-Z]|%20/;
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
+// Código de referencia: zona + sector + número, p. ej. SB0001 (ver docs/AGREGAR-PROPIEDADES.md).
+const CODIGO = /^[A-Z]{2}\d{4}$/;
 
 const S = v => String(v ?? "");
 const isDir = p => fs.existsSync(p) && fs.statSync(p).isDirectory();
@@ -24,15 +26,14 @@ function validateCatalog({ files = readFiles(), imgRoot = IMG_ROOT } = {}) {
   const errors = [], warnings = [];
   const where = new Map();          // propiedad -> "src/propiedades/<archivo>"
   const codes = new Map();
+  const codigos = new Map();
 
   // Por archivo: lo que mantiene fijas la URL, el orden y la fecha.
   for (const { file, data: p } of files) {
     const at = `src/propiedades/${file}`;
     where.set(p, at);
-    const slug = p.slug;
-    if (!S(slug).trim()) {
-      errors.push(`${at}: falta 'slug' (la URL fija de la ficha)`);
-    } else if (typeof slug !== "string" || !SLUG.test(slug)) {
+    const slug = p.slug;   // readFiles() ya puso el nombre del archivo si venía vacío
+    if (typeof slug !== "string" || !SLUG.test(slug)) {
       errors.push(`${at}: 'slug' debe ir en minúsculas, con números y guiones — recibido '${slug}'`);
     } else if (file !== `${slug}.json`) {
       errors.push(`${at}: 'slug' es '${slug}' pero el archivo se llama ${file}. El slug es la URL `
@@ -51,6 +52,13 @@ function validateCatalog({ files = readFiles(), imgRoot = IMG_ROOT } = {}) {
       errors.push(`${at}: 'filename' ${code} repetido (también en ${codes.get(code)})`);
     }
     codes.set(code, at);
+    const codigo = S(p.codigo).trim();
+    if (codigo && !CODIGO.test(codigo)) {
+      errors.push(`${at}: 'codigo' debe ser dos letras mayúsculas y cuatro números (p. ej. SB0001) — recibido '${codigo}'`);
+    } else if (codigo && codigos.has(codigo)) {
+      errors.push(`${at}: 'codigo' ${codigo} repetido (también en ${codigos.get(codigo)})`);
+    }
+    codigos.set(codigo, at);
   }
 
   // Por propiedad, en el orden del sitio.

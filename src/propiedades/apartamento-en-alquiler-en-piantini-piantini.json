@@ -2,6 +2,7 @@
   "slug": "apartamento-en-alquiler-en-piantini-piantini",
   "orden": 3,
   "datePosted": "2026-08-08",
+  "codigo": "SP0006",
   "title": "Apartamento en alquiler en Piantini",
   "filename": "ApartamentoPiantiniAlquiler",
   "area": "Santo Domingo",
@@ -21,7 +22,7 @@
   "status": "",
   "updated": "2026-09-24",
   "faq": [],
-  "folder": "santo-domingo/alquiler-piantini",
+  "folder": "propiedades/apartamento-en-alquiler-en-piantini-piantini",
   "images": [
     "1.png",
     "2.png",

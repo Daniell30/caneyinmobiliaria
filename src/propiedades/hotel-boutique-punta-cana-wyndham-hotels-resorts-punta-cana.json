@@ -2,6 +2,7 @@
   "slug": "hotel-boutique-punta-cana-wyndham-hotels-resorts-punta-cana",
   "orden": 58,
   "datePosted": "2025-08-31",
+  "codigo": "PP0002",
   "title": "Hotel Boutique - Punta Cana Wyndham Hotels & Resorts",
   "filename": "HotelBoutiquePuntaCana",
   "area": "Punta Cana",
@@ -21,7 +22,7 @@
   "status": "",
   "updated": "",
   "faq": [],
-  "folder": "punta-cana/oceana-hotel-boutique",
+  "folder": "propiedades/hotel-boutique-punta-cana-wyndham-hotels-resorts-punta-cana",
   "images": [
     "1.png",
     "2.png",

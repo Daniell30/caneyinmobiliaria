@@ -2,6 +2,7 @@
   "slug": "apartamento-ciudad-modelo-tipo-a-ciudad-modelo",
   "orden": 32,
   "datePosted": "2025-08-31",
+  "codigo": "SC0002",
   "title": "Apartamento - CIUDAD MODELO (TIPO A)",
   "filename": "AptoCiudadModeloTipoA",
   "area": "Santo Domingo",
@@ -21,7 +22,7 @@
   "status": "",
   "updated": "",
   "faq": [],
-  "folder": "santo-domingo/terrazas-del-arroyo-3",
+  "folder": "propiedades/apartamento-ciudad-modelo-tipo-a-ciudad-modelo",
   "images": [
     "5.png",
     "6.png",

@@ -2,6 +2,7 @@
   "slug": "penthouse-en-bella-vista-bella-vista",
   "orden": 12,
   "datePosted": "2026-02-04",
+  "codigo": "SB0007",
   "title": "Penthouse en Bella Vista",
   "filename": "PenthouseBellaVista",
   "area": "Santo Domingo",
@@ -21,7 +22,7 @@
   "status": "",
   "updated": "",
   "faq": [],
-  "folder": "santo-domingo/bella-vista-penthouse-2",
+  "folder": "propiedades/penthouse-en-bella-vista-bella-vista",
   "images": [
     "1.png",
     "2.png",

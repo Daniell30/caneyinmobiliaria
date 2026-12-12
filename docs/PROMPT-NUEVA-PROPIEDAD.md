@@ -68,10 +68,13 @@ Amenidades del residencial:
 
 ## Qué hace Claude con eso (no hay que pedirlo)
 
-1. Copia las fotos a `src/css/images-caney/<zona>/<nombre-slug>/`
+1. Copia las fotos (las JPG de la carpeta `WEBPAGE …` si existen) a
+   `src/css/images-caney/propiedades/<slug>/`
 2. Crea `src/propiedades/<slug>.json` con el `slug` (la URL, que queda fija),
-   `"orden": 0` y `datePosted` con la fecha de hoy, para que la propiedad
-   salga primera en la página de su zona
+   `"orden": 0`, `datePosted` con la fecha de hoy y el siguiente **código de
+   referencia** libre (zona + sector + número, p. ej. SB0009; si tu carpeta ya
+   trae un código, usa ese), para que la propiedad salga primera en la página
+   de su zona
 3. Escribe la descripción **solo con los datos que diste** (no inventa
    metraje, precios, amenidades ni ubicaciones)
 4. Ejecuta `validar_catalogo.py` (la misma validación que corre en el build)

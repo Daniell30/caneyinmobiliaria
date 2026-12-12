@@ -2,6 +2,7 @@
   "slug": "poseidonia-proyecto-cana-bay-cana-bay",
   "orden": 55,
   "datePosted": "2025-08-31",
+  "codigo": "PC0004",
   "title": "POSEIDONIA - Proyecto Cana Bay",
   "filename": "CanaBayPoseidonia",
   "area": "Punta Cana",
@@ -31,7 +32,7 @@
   "status": "",
   "updated": "",
   "faq": [],
-  "folder": "punta-cana/cana-bay-poseidonia-2",
+  "folder": "propiedades/poseidonia-proyecto-cana-bay-cana-bay",
   "images": [
     "2.png",
     "3.png",

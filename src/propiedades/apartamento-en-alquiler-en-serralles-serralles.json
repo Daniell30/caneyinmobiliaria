@@ -2,6 +2,7 @@
   "slug": "apartamento-en-alquiler-en-serralles-serralles",
   "orden": 11,
   "datePosted": "2026-08-08",
+  "codigo": "SS0002",
   "title": "Apartamento en alquiler en Serrallés",
   "filename": "ApartamentoSerrallesAlquiler",
   "area": "Santo Domingo",
@@ -21,7 +22,7 @@
   "status": "",
   "updated": "",
   "faq": [],
-  "folder": "santo-domingo/alquiler-serralles",
+  "folder": "propiedades/apartamento-en-alquiler-en-serralles-serralles",
   "images": [
     "1.png",
     "2.png",

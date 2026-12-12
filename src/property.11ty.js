@@ -167,7 +167,7 @@ function specRows(p) {
     ["Año de construcción", S(p.yearBuilt)],
     ["Condición", S(p.condition)],
     ["Amueblado", S(p.furnished)],
-    ["Código de referencia", S(p.filename)]
+    ["Código de referencia", S(p.codigo)]
   ].filter(([, v]) => S(v).trim() && S(v).trim().toUpperCase() !== "N/A");
 }
 
@@ -342,7 +342,7 @@ module.exports = class {
       "inLanguage": S(site.lang) || "es-DO",
       ...(datePosted ? { "datePosted": datePosted } : {}),
       ...(dateModified ? { "dateModified": dateModified } : {}),
-      "identifier": S(p.filename),
+      "identifier": S(p.codigo),
       "image": imagesAbs,
       "provider": { "@id": ORG_ID },
       "isPartOf": { "@id": `${S(site.url)}/#website` },

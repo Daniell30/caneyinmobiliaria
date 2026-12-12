@@ -2,6 +2,7 @@
   "slug": "apartamento-amueblado-en-alquiler-en-zona-universitaria-zona-universitaria",
   "orden": 5,
   "datePosted": "2026-08-26",
+  "codigo": "SZ0001",
   "title": "Apartamento amueblado en alquiler en Zona Universitaria",
   "filename": "ApartamentoZonaUniversitariaAlquiler",
   "area": "Santo Domingo",
@@ -21,7 +22,7 @@
   "status": "",
   "updated": "",
   "faq": [],
-  "folder": "santo-domingo/zona-universitaria-alquiler",
+  "folder": "propiedades/apartamento-amueblado-en-alquiler-en-zona-universitaria-zona-universitaria",
   "images": [
     "1.png",
     "2.png",

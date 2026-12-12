@@ -2,6 +2,7 @@
   "slug": "apartamento-en-alquiler-en-sector-quisqueya-sector-quisqueya",
   "orden": 14,
   "datePosted": "2026-03-03",
+  "codigo": "SQ0001",
   "title": "Apartamento en alquiler en Sector Quisqueya",
   "filename": "ApartamentoQuisqueyaAlquiler",
   "area": "Santo Domingo",
@@ -21,7 +22,7 @@
   "status": "",
   "updated": "",
   "faq": [],
-  "folder": "santo-domingo/sector-quisqueya-alquiler",
+  "folder": "propiedades/apartamento-en-alquiler-en-sector-quisqueya-sector-quisqueya",
   "images": [
     "1.png",
     "2.png",
