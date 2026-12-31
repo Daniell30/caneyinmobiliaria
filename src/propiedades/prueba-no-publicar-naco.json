@@ -1,0 +1,32 @@
+{
+  "slug": "",
+  "orden": 0,
+  "datePosted": "2026-12-31",
+  "codigo": "SN9999",
+  "title": "PRUEBA no publicar",
+  "area": "Santo Domingo",
+  "sector": "Naco",
+  "type": "Apartamento",
+  "location": "Naco, Distrito Nacional",
+  "price": "US$100,000",
+  "size": "120M2",
+  "bedrooms": "2",
+  "bathrooms": "2.5",
+  "operation": "",
+  "parking": "",
+  "level": "",
+  "yearBuilt": "",
+  "condition": "",
+  "furnished": "",
+  "status": "",
+  "updated": "",
+  "faq": [],
+  "images": [
+    "1.webp",
+    "2.webp",
+    "3.webp",
+    "4.webp",
+    "5.webp"
+  ],
+  "description": ""
+}
