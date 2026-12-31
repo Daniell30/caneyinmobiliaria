@@ -47,6 +47,10 @@ La vista previa también pasa por la **revisión automática** del sitio (fotos 
 existan, campos obligatorios, código repetido, etc.). Si algo está mal, la vista
 previa no se crea: mira [Si algo sale mal](#si-algo-sale-mal).
 
+**Los borradores y sus comentarios son públicos:** quedan en GitHub, donde
+cualquiera puede leerlos. No escribas ahí datos del dueño, teléfonos ni precios
+de negociación.
+
 ## Publicar
 
 Cuando el borrador esté bien, márcalo como listo y pulsa **Publicar**. El sitio
