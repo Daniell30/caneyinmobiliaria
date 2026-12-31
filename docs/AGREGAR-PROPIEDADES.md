@@ -37,6 +37,10 @@ Ejemplo: `src/css/images-caney/propiedades/apartamento-en-naco-torre-sol-naco/1.
 Nombres en minúsculas, sin espacios ni paréntesis. Usa las JPG de la carpeta
 `WEBPAGE …` de tus diseños (1080 × 1350, pesan unos 170 KB frente a ~3 MB las PNG).
 
+El sitio achica cada foto sola cuando alguien la ve (Netlify Image CDN, ver
+`src/_utils/fotos.js`), así que una foto pesada no hace lenta la página. Las JPG
+siguen siendo preferibles porque los originales se guardan en el repositorio.
+
 > Desde diciembre de 2026 cada propiedad tiene **su propia carpeta** dentro de
 > `propiedades/`. Las carpetas viejas por zona (`santo-domingo/…`) ya no se
 > usan para propiedades; sus URLs antiguas redirigen a las nuevas.
