@@ -2,6 +2,7 @@
   "slug": "apartamento-nuevo-en-evaristo-morales-evaristo-morales",
   "orden": 13,
   "datePosted": "2026-04-09",
+  "codigo": "SE0003",
   "title": "Apartamento NUEVO en Evaristo Morales",
   "filename": "ApartamentoEvaristoMorales",
   "area": "Santo Domingo",
@@ -21,7 +22,7 @@
   "status": "",
   "updated": "",
   "faq": [],
-  "folder": "santo-domingo/apartamento-evaristo-morales",
+  "folder": "propiedades/apartamento-nuevo-en-evaristo-morales-evaristo-morales",
   "images": [
     "1.png",
     "2.png",

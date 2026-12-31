@@ -2,6 +2,7 @@
   "slug": "proyecto-de-villas-cap-cana-cap-cana",
   "orden": 56,
   "datePosted": "2025-08-31",
+  "codigo": "PC0003",
   "title": "Proyecto de Villas - Cap Cana",
   "filename": "VillaCapCana",
   "area": "Punta Cana",
@@ -21,7 +22,7 @@
   "status": "",
   "updated": "",
   "faq": [],
-  "folder": "punta-cana/cap-cana-proyecto",
+  "folder": "propiedades/proyecto-de-villas-cap-cana-cap-cana",
   "images": [
     "1.png",
     "2.png",

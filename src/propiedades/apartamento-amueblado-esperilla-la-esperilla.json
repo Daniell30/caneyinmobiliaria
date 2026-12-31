@@ -2,6 +2,7 @@
   "slug": "apartamento-amueblado-esperilla-la-esperilla",
   "orden": 23,
   "datePosted": "2025-10-23",
+  "codigo": "SE0002",
   "title": "Apartamento Amueblado - Esperilla",
   "filename": "ApartamentoAmuebladoEsperilla",
   "area": "Santo Domingo",
@@ -21,7 +22,7 @@
   "status": "",
   "updated": "",
   "faq": [],
-  "folder": "santo-domingo/esperilla-apartamento-alquiler-amueblado",
+  "folder": "propiedades/apartamento-amueblado-esperilla-la-esperilla",
   "images": [
     "1.png",
     "2.png",

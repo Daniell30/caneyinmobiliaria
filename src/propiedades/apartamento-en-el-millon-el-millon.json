@@ -2,6 +2,7 @@
   "slug": "apartamento-en-el-millon-el-millon",
   "orden": 37,
   "datePosted": "2025-08-31",
+  "codigo": "SM0001",
   "title": "Apartamento en El Millón",
   "filename": "AptoElMillon",
   "area": "Santo Domingo",
@@ -21,7 +22,7 @@
   "status": "",
   "updated": "",
   "faq": [],
-  "folder": "santo-domingo/el-millon-1",
+  "folder": "propiedades/apartamento-en-el-millon-el-millon",
   "images": [
     "1.png",
     "2.png",

@@ -2,6 +2,7 @@
   "slug": "apartamento-amueblado-en-la-esperilla-con-vista-al-mar-la-esperilla",
   "orden": 25,
   "datePosted": "2025-08-31",
+  "codigo": "SE0001",
   "title": "Apartamento Amueblado en La Esperilla con Vista al Mar",
   "filename": "AptoLaEsperillaVistaMar",
   "area": "Santo Domingo",
@@ -21,7 +22,7 @@
   "status": "",
   "updated": "",
   "faq": [],
-  "folder": "santo-domingo/esperilla-apartamento-amueblado",
+  "folder": "propiedades/apartamento-amueblado-en-la-esperilla-con-vista-al-mar-la-esperilla",
   "images": [
     "1.png",
     "3.png",

@@ -72,6 +72,7 @@ mantenimiento).
 - [ ] **Apartamento Torre Caney** — 59 palabras, faltan ~191
 - [ ] **Apartamento con terraza en Av. Independencia Km 10** — 66 palabras, faltan ~184
 - [ ] **Apartamento en Los Cacicazgos, próximo a Av. Anacaona** — 68 palabras, faltan ~182
+- [ ] **Apartamento amueblado en alquiler en Bella Vista** — 69 palabras, faltan ~181
 - [ ] **Apartamento NUEVO en Evaristo Morales** — 77 palabras, faltan ~173
 - [ ] **Amplio Apartamento en Bella Vista** — 86 palabras, faltan ~164
 - [ ] **Las Terrenas - Playa Bonita (Proyecto Residencial)** — 87 palabras, faltan ~163
@@ -81,9 +82,12 @@ mantenimiento).
 - [ ] **Apartamento de lujo en Los Cacicazgos, Av. Enriquillo** — 93 palabras, faltan ~157
 - [ ] **Casa en Brisa Oriental - Santo Domingo Este** — 124 palabras, faltan ~126
 - [ ] **Penthouse remodelado en venta en Los Cacicazgos** — 151 palabras, faltan ~99
+- [ ] **Penthouse frente al mar en Marbella, Juan Dolio** — 152 palabras, faltan ~98
 
 ## 2. Datos de ficha técnica
 
+- [ ] **Penthouse frente al mar en Marbella, Juan Dolio**: Año de construcción, Condición (nueva / usada), Estado (Disponible / Reservado / Vendido), Fecha de actualización (AAAA-MM-DD)
+- [ ] **Apartamento amueblado en alquiler en Bella Vista**: Metraje, Nivel, Año de construcción, Condición (nueva / usada), Estado (Disponible / Reservado / Vendido), Fecha de actualización (AAAA-MM-DD)
 - [ ] **Apartamento amueblado en alquiler en Naco**: Nivel, Año de construcción, Condición (nueva / usada), Estado (Disponible / Reservado / Vendido), Fecha de actualización (AAAA-MM-DD)
 - [ ] **Apartamento en venta en Bayahibe**: Nivel, Año de construcción, Condición (nueva / usada), Amueblado (sí / no), Estado (Disponible / Reservado / Vendido), Fecha de actualización (AAAA-MM-DD)
 - [ ] **Apartamento en alquiler en Piantini**: Nivel, Año de construcción, Condición (nueva / usada), Amueblado (sí / no), Estado (Disponible / Reservado / Vendido)
@@ -156,6 +160,8 @@ Sugerencias de preguntas reales: mantenimiento mensual, si aplica bono de
 primera vivienda, formas de pago/financiamiento, tiempo de entrega,
 si acepta mascotas, qué incluye el precio.
 
+- [ ] Penthouse frente al mar en Marbella, Juan Dolio
+- [ ] Apartamento amueblado en alquiler en Bella Vista
 - [ ] Apartamento amueblado en alquiler en Naco
 - [ ] Apartamento en venta en Bayahibe
 - [ ] Apartamento en alquiler en Piantini
@@ -226,494 +232,508 @@ Hoy cada foto lleva un alt genérico («Vista N de …»). Una frase por foto
 que diga qué muestra (p. ej. «Sala del apartamento de 180 m² en Av.
 Enriquillo») las hace útiles para buscadores y asistentes de IA.
 
+### Penthouse frente al mar en Marbella, Juan Dolio
+- [ ] `propiedades/penthouse-frente-al-mar-en-marbella-juan-dolio-marbella/1.jpg` — 
+- [ ] `propiedades/penthouse-frente-al-mar-en-marbella-juan-dolio-marbella/2.jpg` — 
+- [ ] `propiedades/penthouse-frente-al-mar-en-marbella-juan-dolio-marbella/3.jpg` — 
+- [ ] `propiedades/penthouse-frente-al-mar-en-marbella-juan-dolio-marbella/4.jpg` — 
+- [ ] `propiedades/penthouse-frente-al-mar-en-marbella-juan-dolio-marbella/5.jpg` — 
+
+### Apartamento amueblado en alquiler en Bella Vista
+- [ ] `propiedades/apartamento-amueblado-en-alquiler-en-bella-vista-bella-vista/1.jpg` — 
+- [ ] `propiedades/apartamento-amueblado-en-alquiler-en-bella-vista-bella-vista/2.jpg` — 
+- [ ] `propiedades/apartamento-amueblado-en-alquiler-en-bella-vista-bella-vista/3.jpg` — 
+- [ ] `propiedades/apartamento-amueblado-en-alquiler-en-bella-vista-bella-vista/4.jpg` — 
+- [ ] `propiedades/apartamento-amueblado-en-alquiler-en-bella-vista-bella-vista/5.jpg` — 
+
 ### Apartamento amueblado en alquiler en Naco
-- [ ] `santo-domingo/alquiler-naco-amueblado/1.png` — 
-- [ ] `santo-domingo/alquiler-naco-amueblado/2.png` — 
-- [ ] `santo-domingo/alquiler-naco-amueblado/3.png` — 
-- [ ] `santo-domingo/alquiler-naco-amueblado/4.png` — 
-- [ ] `santo-domingo/alquiler-naco-amueblado/5.png` — 
-- [ ] `santo-domingo/alquiler-naco-amueblado/6.png` — 
-- [ ] `santo-domingo/alquiler-naco-amueblado/7.png` — 
+- [ ] `propiedades/apartamento-amueblado-en-alquiler-en-naco-naco/1.png` — 
+- [ ] `propiedades/apartamento-amueblado-en-alquiler-en-naco-naco/2.png` — 
+- [ ] `propiedades/apartamento-amueblado-en-alquiler-en-naco-naco/3.png` — 
+- [ ] `propiedades/apartamento-amueblado-en-alquiler-en-naco-naco/4.png` — 
+- [ ] `propiedades/apartamento-amueblado-en-alquiler-en-naco-naco/5.png` — 
+- [ ] `propiedades/apartamento-amueblado-en-alquiler-en-naco-naco/6.png` — 
+- [ ] `propiedades/apartamento-amueblado-en-alquiler-en-naco-naco/7.png` — 
 
 ### Apartamento en venta en Bayahibe
-- [ ] `otro/bayahibe-apartamento/3.png` — 
-- [ ] `otro/bayahibe-apartamento/4.png` — 
-- [ ] `otro/bayahibe-apartamento/5.png` — 
-- [ ] `otro/bayahibe-apartamento/6.png` — 
-- [ ] `otro/bayahibe-apartamento/7.png` — 
-- [ ] `otro/bayahibe-apartamento/8.png` — 
-- [ ] `otro/bayahibe-apartamento/9.png` — 
+- [ ] `propiedades/apartamento-en-venta-en-bayahibe-bayahibe/3.png` — 
+- [ ] `propiedades/apartamento-en-venta-en-bayahibe-bayahibe/4.png` — 
+- [ ] `propiedades/apartamento-en-venta-en-bayahibe-bayahibe/5.png` — 
+- [ ] `propiedades/apartamento-en-venta-en-bayahibe-bayahibe/6.png` — 
+- [ ] `propiedades/apartamento-en-venta-en-bayahibe-bayahibe/7.png` — 
+- [ ] `propiedades/apartamento-en-venta-en-bayahibe-bayahibe/8.png` — 
+- [ ] `propiedades/apartamento-en-venta-en-bayahibe-bayahibe/9.png` — 
 
 ### Apartamento en alquiler en Piantini
-- [ ] `santo-domingo/alquiler-piantini/1.png` — 
-- [ ] `santo-domingo/alquiler-piantini/2.png` — 
-- [ ] `santo-domingo/alquiler-piantini/3.png` — 
-- [ ] `santo-domingo/alquiler-piantini/4.png` — 
-- [ ] `santo-domingo/alquiler-piantini/5.png` — 
-- [ ] `santo-domingo/alquiler-piantini/6.png` — 
+- [ ] `propiedades/apartamento-en-alquiler-en-piantini-piantini/1.png` — 
+- [ ] `propiedades/apartamento-en-alquiler-en-piantini-piantini/2.png` — 
+- [ ] `propiedades/apartamento-en-alquiler-en-piantini-piantini/3.png` — 
+- [ ] `propiedades/apartamento-en-alquiler-en-piantini-piantini/4.png` — 
+- [ ] `propiedades/apartamento-en-alquiler-en-piantini-piantini/5.png` — 
+- [ ] `propiedades/apartamento-en-alquiler-en-piantini-piantini/6.png` — 
 
 ### Penthouse remodelado en venta en Los Cacicazgos
-- [ ] `santo-domingo/penthouse-los-cacicazgos-remodelado/1.png` — 
-- [ ] `santo-domingo/penthouse-los-cacicazgos-remodelado/2.png` — 
-- [ ] `santo-domingo/penthouse-los-cacicazgos-remodelado/3.png` — 
-- [ ] `santo-domingo/penthouse-los-cacicazgos-remodelado/4.png` — 
-- [ ] `santo-domingo/penthouse-los-cacicazgos-remodelado/5.png` — 
-- [ ] `santo-domingo/penthouse-los-cacicazgos-remodelado/6.png` — 
-- [ ] `santo-domingo/penthouse-los-cacicazgos-remodelado/7.png` — 
-- [ ] `santo-domingo/penthouse-los-cacicazgos-remodelado/8.png` — 
-- [ ] `santo-domingo/penthouse-los-cacicazgos-remodelado/9.png` — 
+- [ ] `propiedades/penthouse-remodelado-en-venta-en-los-cacicazgos-los-cacicazgos/1.png` — 
+- [ ] `propiedades/penthouse-remodelado-en-venta-en-los-cacicazgos-los-cacicazgos/2.png` — 
+- [ ] `propiedades/penthouse-remodelado-en-venta-en-los-cacicazgos-los-cacicazgos/3.png` — 
+- [ ] `propiedades/penthouse-remodelado-en-venta-en-los-cacicazgos-los-cacicazgos/4.png` — 
+- [ ] `propiedades/penthouse-remodelado-en-venta-en-los-cacicazgos-los-cacicazgos/5.png` — 
+- [ ] `propiedades/penthouse-remodelado-en-venta-en-los-cacicazgos-los-cacicazgos/6.png` — 
+- [ ] `propiedades/penthouse-remodelado-en-venta-en-los-cacicazgos-los-cacicazgos/7.png` — 
+- [ ] `propiedades/penthouse-remodelado-en-venta-en-los-cacicazgos-los-cacicazgos/8.png` — 
+- [ ] `propiedades/penthouse-remodelado-en-venta-en-los-cacicazgos-los-cacicazgos/9.png` — 
 
 ### Apartamento amueblado en alquiler en Zona Universitaria
-- [ ] `santo-domingo/zona-universitaria-alquiler/1.png` — 
-- [ ] `santo-domingo/zona-universitaria-alquiler/2.png` — 
-- [ ] `santo-domingo/zona-universitaria-alquiler/3.png` — 
-- [ ] `santo-domingo/zona-universitaria-alquiler/4.png` — 
-- [ ] `santo-domingo/zona-universitaria-alquiler/5.png` — 
+- [ ] `propiedades/apartamento-amueblado-en-alquiler-en-zona-universitaria-zona-universitaria/1.png` — 
+- [ ] `propiedades/apartamento-amueblado-en-alquiler-en-zona-universitaria-zona-universitaria/2.png` — 
+- [ ] `propiedades/apartamento-amueblado-en-alquiler-en-zona-universitaria-zona-universitaria/3.png` — 
+- [ ] `propiedades/apartamento-amueblado-en-alquiler-en-zona-universitaria-zona-universitaria/4.png` — 
+- [ ] `propiedades/apartamento-amueblado-en-alquiler-en-zona-universitaria-zona-universitaria/5.png` — 
 
 ### Apartamento en alquiler en Av. Enriquillo
-- [ ] `santo-domingo/av-enriquillo-alquiler/1.png` — 
-- [ ] `santo-domingo/av-enriquillo-alquiler/2.png` — 
-- [ ] `santo-domingo/av-enriquillo-alquiler/3.png` — 
-- [ ] `santo-domingo/av-enriquillo-alquiler/4.png` — 
-- [ ] `santo-domingo/av-enriquillo-alquiler/5.png` — 
+- [ ] `propiedades/apartamento-en-alquiler-en-av-enriquillo-los-cacicazgos/1.png` — 
+- [ ] `propiedades/apartamento-en-alquiler-en-av-enriquillo-los-cacicazgos/2.png` — 
+- [ ] `propiedades/apartamento-en-alquiler-en-av-enriquillo-los-cacicazgos/3.png` — 
+- [ ] `propiedades/apartamento-en-alquiler-en-av-enriquillo-los-cacicazgos/4.png` — 
+- [ ] `propiedades/apartamento-en-alquiler-en-av-enriquillo-los-cacicazgos/5.png` — 
 
 ### Apartamento en Bella Vista, próximo a Av. Anacaona
-- [ ] `santo-domingo/bella-vista-av-anacaona/1.png` — 
-- [ ] `santo-domingo/bella-vista-av-anacaona/2.png` — 
-- [ ] `santo-domingo/bella-vista-av-anacaona/3.png` — 
-- [ ] `santo-domingo/bella-vista-av-anacaona/4.png` — 
-- [ ] `santo-domingo/bella-vista-av-anacaona/5.png` — 
-- [ ] `santo-domingo/bella-vista-av-anacaona/6.png` — 
-- [ ] `santo-domingo/bella-vista-av-anacaona/7.png` — 
-- [ ] `santo-domingo/bella-vista-av-anacaona/8.png` — 
-- [ ] `santo-domingo/bella-vista-av-anacaona/9.png` — 
+- [ ] `propiedades/apartamento-en-bella-vista-proximo-a-av-anacaona-bella-vista/1.png` — 
+- [ ] `propiedades/apartamento-en-bella-vista-proximo-a-av-anacaona-bella-vista/2.png` — 
+- [ ] `propiedades/apartamento-en-bella-vista-proximo-a-av-anacaona-bella-vista/3.png` — 
+- [ ] `propiedades/apartamento-en-bella-vista-proximo-a-av-anacaona-bella-vista/4.png` — 
+- [ ] `propiedades/apartamento-en-bella-vista-proximo-a-av-anacaona-bella-vista/5.png` — 
+- [ ] `propiedades/apartamento-en-bella-vista-proximo-a-av-anacaona-bella-vista/6.png` — 
+- [ ] `propiedades/apartamento-en-bella-vista-proximo-a-av-anacaona-bella-vista/7.png` — 
+- [ ] `propiedades/apartamento-en-bella-vista-proximo-a-av-anacaona-bella-vista/8.png` — 
+- [ ] `propiedades/apartamento-en-bella-vista-proximo-a-av-anacaona-bella-vista/9.png` — 
 
 ### Apartamento amueblado en alquiler en El Millón
-- [ ] `santo-domingo/el-millon-alquiler/1.png` — 
-- [ ] `santo-domingo/el-millon-alquiler/2.png` — 
-- [ ] `santo-domingo/el-millon-alquiler/3.png` — 
-- [ ] `santo-domingo/el-millon-alquiler/4.png` — 
+- [ ] `propiedades/apartamento-amueblado-en-alquiler-en-el-millon-el-millon/1.png` — 
+- [ ] `propiedades/apartamento-amueblado-en-alquiler-en-el-millon-el-millon/2.png` — 
+- [ ] `propiedades/apartamento-amueblado-en-alquiler-en-el-millon-el-millon/3.png` — 
+- [ ] `propiedades/apartamento-amueblado-en-alquiler-en-el-millon-el-millon/4.png` — 
 
 ### Proyecto residencial en Sector Honduras
-- [ ] `santo-domingo/proyecto-residencial-honduras/2.png` — 
-- [ ] `santo-domingo/proyecto-residencial-honduras/3.png` — 
-- [ ] `santo-domingo/proyecto-residencial-honduras/4.png` — 
-- [ ] `santo-domingo/proyecto-residencial-honduras/5.png` — 
-- [ ] `santo-domingo/proyecto-residencial-honduras/6.png` — 
-- [ ] `santo-domingo/proyecto-residencial-honduras/7.png` — 
-- [ ] `santo-domingo/proyecto-residencial-honduras/8.png` — 
-- [ ] `santo-domingo/proyecto-residencial-honduras/9.png` — 
+- [ ] `propiedades/proyecto-residencial-en-sector-honduras-sector-honduras/2.png` — 
+- [ ] `propiedades/proyecto-residencial-en-sector-honduras-sector-honduras/3.png` — 
+- [ ] `propiedades/proyecto-residencial-en-sector-honduras-sector-honduras/4.png` — 
+- [ ] `propiedades/proyecto-residencial-en-sector-honduras-sector-honduras/5.png` — 
+- [ ] `propiedades/proyecto-residencial-en-sector-honduras-sector-honduras/6.png` — 
+- [ ] `propiedades/proyecto-residencial-en-sector-honduras-sector-honduras/7.png` — 
+- [ ] `propiedades/proyecto-residencial-en-sector-honduras-sector-honduras/8.png` — 
+- [ ] `propiedades/proyecto-residencial-en-sector-honduras-sector-honduras/9.png` — 
 
 ### Apartamento clásico en Av. Enriquillo, Los Cacicazgos
-- [ ] `santo-domingo/av-enriquillo-apartamento-clasico/1.png` — 
-- [ ] `santo-domingo/av-enriquillo-apartamento-clasico/2.png` — 
-- [ ] `santo-domingo/av-enriquillo-apartamento-clasico/3.png` — 
-- [ ] `santo-domingo/av-enriquillo-apartamento-clasico/4.png` — 
-- [ ] `santo-domingo/av-enriquillo-apartamento-clasico/5.png` — 
-- [ ] `santo-domingo/av-enriquillo-apartamento-clasico/6.png` — 
-- [ ] `santo-domingo/av-enriquillo-apartamento-clasico/7.png` — 
-- [ ] `santo-domingo/av-enriquillo-apartamento-clasico/8.png` — 
-- [ ] `santo-domingo/av-enriquillo-apartamento-clasico/9.png` — 
+- [ ] `propiedades/apartamento-clasico-en-av-enriquillo-los-cacicazgos-los-cacicazgos/1.png` — 
+- [ ] `propiedades/apartamento-clasico-en-av-enriquillo-los-cacicazgos-los-cacicazgos/2.png` — 
+- [ ] `propiedades/apartamento-clasico-en-av-enriquillo-los-cacicazgos-los-cacicazgos/3.png` — 
+- [ ] `propiedades/apartamento-clasico-en-av-enriquillo-los-cacicazgos-los-cacicazgos/4.png` — 
+- [ ] `propiedades/apartamento-clasico-en-av-enriquillo-los-cacicazgos-los-cacicazgos/5.png` — 
+- [ ] `propiedades/apartamento-clasico-en-av-enriquillo-los-cacicazgos-los-cacicazgos/6.png` — 
+- [ ] `propiedades/apartamento-clasico-en-av-enriquillo-los-cacicazgos-los-cacicazgos/7.png` — 
+- [ ] `propiedades/apartamento-clasico-en-av-enriquillo-los-cacicazgos-los-cacicazgos/8.png` — 
+- [ ] `propiedades/apartamento-clasico-en-av-enriquillo-los-cacicazgos-los-cacicazgos/9.png` — 
 
 ### Apartamento en alquiler en Serrallés
-- [ ] `santo-domingo/alquiler-serralles/1.png` — 
-- [ ] `santo-domingo/alquiler-serralles/2.png` — 
-- [ ] `santo-domingo/alquiler-serralles/3.png` — 
-- [ ] `santo-domingo/alquiler-serralles/4.png` — 
-- [ ] `santo-domingo/alquiler-serralles/5.png` — 
-- [ ] `santo-domingo/alquiler-serralles/6.png` — 
+- [ ] `propiedades/apartamento-en-alquiler-en-serralles-serralles/1.png` — 
+- [ ] `propiedades/apartamento-en-alquiler-en-serralles-serralles/2.png` — 
+- [ ] `propiedades/apartamento-en-alquiler-en-serralles-serralles/3.png` — 
+- [ ] `propiedades/apartamento-en-alquiler-en-serralles-serralles/4.png` — 
+- [ ] `propiedades/apartamento-en-alquiler-en-serralles-serralles/5.png` — 
+- [ ] `propiedades/apartamento-en-alquiler-en-serralles-serralles/6.png` — 
 
 ### Penthouse en Bella Vista
-- [ ] `santo-domingo/bella-vista-penthouse-2/1.png` — 
-- [ ] `santo-domingo/bella-vista-penthouse-2/2.png` — 
-- [ ] `santo-domingo/bella-vista-penthouse-2/3.png` — 
-- [ ] `santo-domingo/bella-vista-penthouse-2/4.png` — 
-- [ ] `santo-domingo/bella-vista-penthouse-2/5.png` — 
-- [ ] `santo-domingo/bella-vista-penthouse-2/6.png` — 
-- [ ] `santo-domingo/bella-vista-penthouse-2/7.png` — 
-- [ ] `santo-domingo/bella-vista-penthouse-2/8.png` — 
+- [ ] `propiedades/penthouse-en-bella-vista-bella-vista/1.png` — 
+- [ ] `propiedades/penthouse-en-bella-vista-bella-vista/2.png` — 
+- [ ] `propiedades/penthouse-en-bella-vista-bella-vista/3.png` — 
+- [ ] `propiedades/penthouse-en-bella-vista-bella-vista/4.png` — 
+- [ ] `propiedades/penthouse-en-bella-vista-bella-vista/5.png` — 
+- [ ] `propiedades/penthouse-en-bella-vista-bella-vista/6.png` — 
+- [ ] `propiedades/penthouse-en-bella-vista-bella-vista/7.png` — 
+- [ ] `propiedades/penthouse-en-bella-vista-bella-vista/8.png` — 
 
 ### Apartamento NUEVO en Evaristo Morales
-- [ ] `santo-domingo/apartamento-evaristo-morales/1.png` — 
-- [ ] `santo-domingo/apartamento-evaristo-morales/2.png` — 
-- [ ] `santo-domingo/apartamento-evaristo-morales/4.png` — 
-- [ ] `santo-domingo/apartamento-evaristo-morales/5.png` — 
-- [ ] `santo-domingo/apartamento-evaristo-morales/6.png` — 
-- [ ] `santo-domingo/apartamento-evaristo-morales/7.png` — 
-- [ ] `santo-domingo/apartamento-evaristo-morales/8.png` — 
+- [ ] `propiedades/apartamento-nuevo-en-evaristo-morales-evaristo-morales/1.png` — 
+- [ ] `propiedades/apartamento-nuevo-en-evaristo-morales-evaristo-morales/2.png` — 
+- [ ] `propiedades/apartamento-nuevo-en-evaristo-morales-evaristo-morales/4.png` — 
+- [ ] `propiedades/apartamento-nuevo-en-evaristo-morales-evaristo-morales/5.png` — 
+- [ ] `propiedades/apartamento-nuevo-en-evaristo-morales-evaristo-morales/6.png` — 
+- [ ] `propiedades/apartamento-nuevo-en-evaristo-morales-evaristo-morales/7.png` — 
+- [ ] `propiedades/apartamento-nuevo-en-evaristo-morales-evaristo-morales/8.png` — 
 
 ### Apartamento en alquiler en Sector Quisqueya
-- [ ] `santo-domingo/sector-quisqueya-alquiler/1.png` — 
-- [ ] `santo-domingo/sector-quisqueya-alquiler/2.png` — 
-- [ ] `santo-domingo/sector-quisqueya-alquiler/3.png` — 
-- [ ] `santo-domingo/sector-quisqueya-alquiler/4.png` — 
-- [ ] `santo-domingo/sector-quisqueya-alquiler/5.png` — 
+- [ ] `propiedades/apartamento-en-alquiler-en-sector-quisqueya-sector-quisqueya/1.png` — 
+- [ ] `propiedades/apartamento-en-alquiler-en-sector-quisqueya-sector-quisqueya/2.png` — 
+- [ ] `propiedades/apartamento-en-alquiler-en-sector-quisqueya-sector-quisqueya/3.png` — 
+- [ ] `propiedades/apartamento-en-alquiler-en-sector-quisqueya-sector-quisqueya/4.png` — 
+- [ ] `propiedades/apartamento-en-alquiler-en-sector-quisqueya-sector-quisqueya/5.png` — 
 
 ### Apartamento en Los Cacicazgos, próximo a Av. Anacaona
-- [ ] `santo-domingo/apartamento-los-cacicazgos-anacaona/1.png` — 
-- [ ] `santo-domingo/apartamento-los-cacicazgos-anacaona/2.png` — 
-- [ ] `santo-domingo/apartamento-los-cacicazgos-anacaona/3.png` — 
-- [ ] `santo-domingo/apartamento-los-cacicazgos-anacaona/4.png` — 
-- [ ] `santo-domingo/apartamento-los-cacicazgos-anacaona/5.png` — 
-- [ ] `santo-domingo/apartamento-los-cacicazgos-anacaona/6.png` — 
-- [ ] `santo-domingo/apartamento-los-cacicazgos-anacaona/7.png` — 
-- [ ] `santo-domingo/apartamento-los-cacicazgos-anacaona/8.png` — 
-- [ ] `santo-domingo/apartamento-los-cacicazgos-anacaona/9.png` — 
-- [ ] `santo-domingo/apartamento-los-cacicazgos-anacaona/10.png` — 
+- [ ] `propiedades/apartamento-en-los-cacicazgos-proximo-a-av-anacaona-los-cacicazgos/1.png` — 
+- [ ] `propiedades/apartamento-en-los-cacicazgos-proximo-a-av-anacaona-los-cacicazgos/2.png` — 
+- [ ] `propiedades/apartamento-en-los-cacicazgos-proximo-a-av-anacaona-los-cacicazgos/3.png` — 
+- [ ] `propiedades/apartamento-en-los-cacicazgos-proximo-a-av-anacaona-los-cacicazgos/4.png` — 
+- [ ] `propiedades/apartamento-en-los-cacicazgos-proximo-a-av-anacaona-los-cacicazgos/5.png` — 
+- [ ] `propiedades/apartamento-en-los-cacicazgos-proximo-a-av-anacaona-los-cacicazgos/6.png` — 
+- [ ] `propiedades/apartamento-en-los-cacicazgos-proximo-a-av-anacaona-los-cacicazgos/7.png` — 
+- [ ] `propiedades/apartamento-en-los-cacicazgos-proximo-a-av-anacaona-los-cacicazgos/8.png` — 
+- [ ] `propiedades/apartamento-en-los-cacicazgos-proximo-a-av-anacaona-los-cacicazgos/9.png` — 
+- [ ] `propiedades/apartamento-en-los-cacicazgos-proximo-a-av-anacaona-los-cacicazgos/10.png` — 
 
 ### Solar + villa en Pedro Brand, Lomas Lindas
-- [ ] `santo-domingo/solar-y-villa-pedro-brand-lomas-lindas/1.png` — 
-- [ ] `santo-domingo/solar-y-villa-pedro-brand-lomas-lindas/2.png` — 
-- [ ] `santo-domingo/solar-y-villa-pedro-brand-lomas-lindas/3.png` — 
-- [ ] `santo-domingo/solar-y-villa-pedro-brand-lomas-lindas/4.png` — 
+- [ ] `propiedades/solar-villa-en-pedro-brand-lomas-lindas-pedro-brand-lomas-lindas/1.png` — 
+- [ ] `propiedades/solar-villa-en-pedro-brand-lomas-lindas-pedro-brand-lomas-lindas/2.png` — 
+- [ ] `propiedades/solar-villa-en-pedro-brand-lomas-lindas-pedro-brand-lomas-lindas/3.png` — 
+- [ ] `propiedades/solar-villa-en-pedro-brand-lomas-lindas-pedro-brand-lomas-lindas/4.png` — 
 
 ### Penthouse de lujo en Los Cacicazgos
-- [ ] `santo-domingo/penthouse-los-cascicazgos/1.png` — 
-- [ ] `santo-domingo/penthouse-los-cascicazgos/2.png` — 
-- [ ] `santo-domingo/penthouse-los-cascicazgos/3.png` — 
-- [ ] `santo-domingo/penthouse-los-cascicazgos/4.png` — 
-- [ ] `santo-domingo/penthouse-los-cascicazgos/5.png` — 
-- [ ] `santo-domingo/penthouse-los-cascicazgos/6.png` — 
-- [ ] `santo-domingo/penthouse-los-cascicazgos/7.png` — 
-- [ ] `santo-domingo/penthouse-los-cascicazgos/8.png` — 
-- [ ] `santo-domingo/penthouse-los-cascicazgos/9.png` — 
-- [ ] `santo-domingo/penthouse-los-cascicazgos/10.png` — 
-- [ ] `santo-domingo/penthouse-los-cascicazgos/11.png` — 
+- [ ] `propiedades/penthouse-de-lujo-en-los-cacicazgos-los-cacicazgos/1.png` — 
+- [ ] `propiedades/penthouse-de-lujo-en-los-cacicazgos-los-cacicazgos/2.png` — 
+- [ ] `propiedades/penthouse-de-lujo-en-los-cacicazgos-los-cacicazgos/3.png` — 
+- [ ] `propiedades/penthouse-de-lujo-en-los-cacicazgos-los-cacicazgos/4.png` — 
+- [ ] `propiedades/penthouse-de-lujo-en-los-cacicazgos-los-cacicazgos/5.png` — 
+- [ ] `propiedades/penthouse-de-lujo-en-los-cacicazgos-los-cacicazgos/6.png` — 
+- [ ] `propiedades/penthouse-de-lujo-en-los-cacicazgos-los-cacicazgos/7.png` — 
+- [ ] `propiedades/penthouse-de-lujo-en-los-cacicazgos-los-cacicazgos/8.png` — 
+- [ ] `propiedades/penthouse-de-lujo-en-los-cacicazgos-los-cacicazgos/9.png` — 
+- [ ] `propiedades/penthouse-de-lujo-en-los-cacicazgos-los-cacicazgos/10.png` — 
+- [ ] `propiedades/penthouse-de-lujo-en-los-cacicazgos-los-cacicazgos/11.png` — 
 
 ### Apartamento de lujo en Los Cacicazgos, Av. Enriquillo
-- [ ] `santo-domingo/av-enriquillo-los-cacicazgos/1.png` — 
-- [ ] `santo-domingo/av-enriquillo-los-cacicazgos/2.png` — 
-- [ ] `santo-domingo/av-enriquillo-los-cacicazgos/3.png` — 
-- [ ] `santo-domingo/av-enriquillo-los-cacicazgos/4.png` — 
-- [ ] `santo-domingo/av-enriquillo-los-cacicazgos/5.png` — 
-- [ ] `santo-domingo/av-enriquillo-los-cacicazgos/6.png` — 
-- [ ] `santo-domingo/av-enriquillo-los-cacicazgos/7.png` — 
-- [ ] `santo-domingo/av-enriquillo-los-cacicazgos/8.png` — 
-- [ ] `santo-domingo/av-enriquillo-los-cacicazgos/9.png` — 
+- [ ] `propiedades/apartamento-de-lujo-en-los-cacicazgos-av-enriquillo-los-cacicazgos/1.png` — 
+- [ ] `propiedades/apartamento-de-lujo-en-los-cacicazgos-av-enriquillo-los-cacicazgos/2.png` — 
+- [ ] `propiedades/apartamento-de-lujo-en-los-cacicazgos-av-enriquillo-los-cacicazgos/3.png` — 
+- [ ] `propiedades/apartamento-de-lujo-en-los-cacicazgos-av-enriquillo-los-cacicazgos/4.png` — 
+- [ ] `propiedades/apartamento-de-lujo-en-los-cacicazgos-av-enriquillo-los-cacicazgos/5.png` — 
+- [ ] `propiedades/apartamento-de-lujo-en-los-cacicazgos-av-enriquillo-los-cacicazgos/6.png` — 
+- [ ] `propiedades/apartamento-de-lujo-en-los-cacicazgos-av-enriquillo-los-cacicazgos/7.png` — 
+- [ ] `propiedades/apartamento-de-lujo-en-los-cacicazgos-av-enriquillo-los-cacicazgos/8.png` — 
+- [ ] `propiedades/apartamento-de-lujo-en-los-cacicazgos-av-enriquillo-los-cacicazgos/9.png` — 
 
 ### Apartamento amueblado en Bella Vista
-- [ ] `santo-domingo/apartamento-bella-vista-amueblado/1.png` — 
-- [ ] `santo-domingo/apartamento-bella-vista-amueblado/2.png` — 
-- [ ] `santo-domingo/apartamento-bella-vista-amueblado/3.png` — 
-- [ ] `santo-domingo/apartamento-bella-vista-amueblado/4.png` — 
-- [ ] `santo-domingo/apartamento-bella-vista-amueblado/5.png` — 
-- [ ] `santo-domingo/apartamento-bella-vista-amueblado/6.png` — 
-- [ ] `santo-domingo/apartamento-bella-vista-amueblado/7.png` — 
+- [ ] `propiedades/apartamento-amueblado-en-bella-vista-bella-vista/1.png` — 
+- [ ] `propiedades/apartamento-amueblado-en-bella-vista-bella-vista/2.png` — 
+- [ ] `propiedades/apartamento-amueblado-en-bella-vista-bella-vista/3.png` — 
+- [ ] `propiedades/apartamento-amueblado-en-bella-vista-bella-vista/4.png` — 
+- [ ] `propiedades/apartamento-amueblado-en-bella-vista-bella-vista/5.png` — 
+- [ ] `propiedades/apartamento-amueblado-en-bella-vista-bella-vista/6.png` — 
+- [ ] `propiedades/apartamento-amueblado-en-bella-vista-bella-vista/7.png` — 
 
 ### Bella Vista Penthouse
-- [ ] `santo-domingo/bella-vista-penthouse/1.png` — 
-- [ ] `santo-domingo/bella-vista-penthouse/2.png` — 
-- [ ] `santo-domingo/bella-vista-penthouse/3.png` — 
-- [ ] `santo-domingo/bella-vista-penthouse/4.png` — 
-- [ ] `santo-domingo/bella-vista-penthouse/5.png` — 
-- [ ] `santo-domingo/bella-vista-penthouse/6.png` — 
+- [ ] `propiedades/bella-vista-penthouse-bella-vista/1.png` — 
+- [ ] `propiedades/bella-vista-penthouse-bella-vista/2.png` — 
+- [ ] `propiedades/bella-vista-penthouse-bella-vista/3.png` — 
+- [ ] `propiedades/bella-vista-penthouse-bella-vista/4.png` — 
+- [ ] `propiedades/bella-vista-penthouse-bella-vista/5.png` — 
+- [ ] `propiedades/bella-vista-penthouse-bella-vista/6.png` — 
 
 ### Apartamento con terraza en Av. Independencia Km 10
-- [ ] `santo-domingo/independencia-km10/1.png` — 
-- [ ] `santo-domingo/independencia-km10/2.png` — 
-- [ ] `santo-domingo/independencia-km10/3.png` — 
-- [ ] `santo-domingo/independencia-km10/4.png` — 
+- [ ] `propiedades/apartamento-con-terraza-en-av-independencia-km-10-av-independencia/1.png` — 
+- [ ] `propiedades/apartamento-con-terraza-en-av-independencia-km-10-av-independencia/2.png` — 
+- [ ] `propiedades/apartamento-con-terraza-en-av-independencia-km-10-av-independencia/3.png` — 
+- [ ] `propiedades/apartamento-con-terraza-en-av-independencia-km-10-av-independencia/4.png` — 
 
 ### Amplio Apartamento en Bella Vista
-- [ ] `santo-domingo/bella-vista-torre-gaspar-polanco/1.png` — 
-- [ ] `santo-domingo/bella-vista-torre-gaspar-polanco/3.png` — 
-- [ ] `santo-domingo/bella-vista-torre-gaspar-polanco/4.png` — 
-- [ ] `santo-domingo/bella-vista-torre-gaspar-polanco/5.png` — 
-- [ ] `santo-domingo/bella-vista-torre-gaspar-polanco/6.png` — 
-- [ ] `santo-domingo/bella-vista-torre-gaspar-polanco/7.png` — 
-- [ ] `santo-domingo/bella-vista-torre-gaspar-polanco/8.png` — 
+- [ ] `propiedades/amplio-apartamento-en-bella-vista-bella-vista/1.png` — 
+- [ ] `propiedades/amplio-apartamento-en-bella-vista-bella-vista/3.png` — 
+- [ ] `propiedades/amplio-apartamento-en-bella-vista-bella-vista/4.png` — 
+- [ ] `propiedades/amplio-apartamento-en-bella-vista-bella-vista/5.png` — 
+- [ ] `propiedades/amplio-apartamento-en-bella-vista-bella-vista/6.png` — 
+- [ ] `propiedades/amplio-apartamento-en-bella-vista-bella-vista/7.png` — 
+- [ ] `propiedades/amplio-apartamento-en-bella-vista-bella-vista/8.png` — 
 
 ### Apartamento Amueblado - Esperilla
-- [ ] `santo-domingo/esperilla-apartamento-alquiler-amueblado/1.png` — 
-- [ ] `santo-domingo/esperilla-apartamento-alquiler-amueblado/2.png` — 
-- [ ] `santo-domingo/esperilla-apartamento-alquiler-amueblado/3.png` — 
-- [ ] `santo-domingo/esperilla-apartamento-alquiler-amueblado/4.png` — 
-- [ ] `santo-domingo/esperilla-apartamento-alquiler-amueblado/5.png` — 
-- [ ] `santo-domingo/esperilla-apartamento-alquiler-amueblado/6.png` — 
-- [ ] `santo-domingo/esperilla-apartamento-alquiler-amueblado/7.png` — 
-- [ ] `santo-domingo/esperilla-apartamento-alquiler-amueblado/8.png` — 
-- [ ] `santo-domingo/esperilla-apartamento-alquiler-amueblado/9.png` — 
-- [ ] `santo-domingo/esperilla-apartamento-alquiler-amueblado/10.png` — 
-- [ ] `santo-domingo/esperilla-apartamento-alquiler-amueblado/11.png` — 
-- [ ] `santo-domingo/esperilla-apartamento-alquiler-amueblado/12.png` — 
+- [ ] `propiedades/apartamento-amueblado-esperilla-la-esperilla/1.png` — 
+- [ ] `propiedades/apartamento-amueblado-esperilla-la-esperilla/2.png` — 
+- [ ] `propiedades/apartamento-amueblado-esperilla-la-esperilla/3.png` — 
+- [ ] `propiedades/apartamento-amueblado-esperilla-la-esperilla/4.png` — 
+- [ ] `propiedades/apartamento-amueblado-esperilla-la-esperilla/5.png` — 
+- [ ] `propiedades/apartamento-amueblado-esperilla-la-esperilla/6.png` — 
+- [ ] `propiedades/apartamento-amueblado-esperilla-la-esperilla/7.png` — 
+- [ ] `propiedades/apartamento-amueblado-esperilla-la-esperilla/8.png` — 
+- [ ] `propiedades/apartamento-amueblado-esperilla-la-esperilla/9.png` — 
+- [ ] `propiedades/apartamento-amueblado-esperilla-la-esperilla/10.png` — 
+- [ ] `propiedades/apartamento-amueblado-esperilla-la-esperilla/11.png` — 
+- [ ] `propiedades/apartamento-amueblado-esperilla-la-esperilla/12.png` — 
 
 ### Moderno apartamento en venta en Los Cacicazgos
-- [ ] `santo-domingo/apartamento-los-cacicazgos/1.png` — 
-- [ ] `santo-domingo/apartamento-los-cacicazgos/3.png` — 
-- [ ] `santo-domingo/apartamento-los-cacicazgos/5.png` — 
-- [ ] `santo-domingo/apartamento-los-cacicazgos/8.png` — 
-- [ ] `santo-domingo/apartamento-los-cacicazgos/7.png` — 
-- [ ] `santo-domingo/apartamento-los-cacicazgos/11.png` — 
+- [ ] `propiedades/moderno-apartamento-en-venta-en-los-cacicazgos-los-cacicazgos/1.png` — 
+- [ ] `propiedades/moderno-apartamento-en-venta-en-los-cacicazgos-los-cacicazgos/3.png` — 
+- [ ] `propiedades/moderno-apartamento-en-venta-en-los-cacicazgos-los-cacicazgos/5.png` — 
+- [ ] `propiedades/moderno-apartamento-en-venta-en-los-cacicazgos-los-cacicazgos/8.png` — 
+- [ ] `propiedades/moderno-apartamento-en-venta-en-los-cacicazgos-los-cacicazgos/7.png` — 
+- [ ] `propiedades/moderno-apartamento-en-venta-en-los-cacicazgos-los-cacicazgos/11.png` — 
 
 ### Apartamento Amueblado en La Esperilla con Vista al Mar
-- [ ] `santo-domingo/esperilla-apartamento-amueblado/1.png` — 
-- [ ] `santo-domingo/esperilla-apartamento-amueblado/3.png` — 
-- [ ] `santo-domingo/esperilla-apartamento-amueblado/4.png` — 
-- [ ] `santo-domingo/esperilla-apartamento-amueblado/5.png` — 
-- [ ] `santo-domingo/esperilla-apartamento-amueblado/6.png` — 
-- [ ] `santo-domingo/esperilla-apartamento-amueblado/7.png` — 
-- [ ] `santo-domingo/esperilla-apartamento-amueblado/8.png` — 
+- [ ] `propiedades/apartamento-amueblado-en-la-esperilla-con-vista-al-mar-la-esperilla/1.png` — 
+- [ ] `propiedades/apartamento-amueblado-en-la-esperilla-con-vista-al-mar-la-esperilla/3.png` — 
+- [ ] `propiedades/apartamento-amueblado-en-la-esperilla-con-vista-al-mar-la-esperilla/4.png` — 
+- [ ] `propiedades/apartamento-amueblado-en-la-esperilla-con-vista-al-mar-la-esperilla/5.png` — 
+- [ ] `propiedades/apartamento-amueblado-en-la-esperilla-con-vista-al-mar-la-esperilla/6.png` — 
+- [ ] `propiedades/apartamento-amueblado-en-la-esperilla-con-vista-al-mar-la-esperilla/7.png` — 
+- [ ] `propiedades/apartamento-amueblado-en-la-esperilla-con-vista-al-mar-la-esperilla/8.png` — 
 
 ### Penthouse con Terraza y Vista en Gazcue
-- [ ] `santo-domingo/gazcue-penthouse/1.png` — 
-- [ ] `santo-domingo/gazcue-penthouse/4.png` — 
-- [ ] `santo-domingo/gazcue-penthouse/6.png` — 
-- [ ] `santo-domingo/gazcue-penthouse/8.png` — 
-- [ ] `santo-domingo/gazcue-penthouse/10.png` — 
-- [ ] `santo-domingo/gazcue-penthouse/12.png` — 
-- [ ] `santo-domingo/gazcue-penthouse/14.png` — 
-- [ ] `santo-domingo/gazcue-penthouse/16.png` — 
-- [ ] `santo-domingo/gazcue-penthouse/18.png` — 
+- [ ] `propiedades/penthouse-con-terraza-y-vista-en-gazcue-gazcue/1.png` — 
+- [ ] `propiedades/penthouse-con-terraza-y-vista-en-gazcue-gazcue/4.png` — 
+- [ ] `propiedades/penthouse-con-terraza-y-vista-en-gazcue-gazcue/6.png` — 
+- [ ] `propiedades/penthouse-con-terraza-y-vista-en-gazcue-gazcue/8.png` — 
+- [ ] `propiedades/penthouse-con-terraza-y-vista-en-gazcue-gazcue/10.png` — 
+- [ ] `propiedades/penthouse-con-terraza-y-vista-en-gazcue-gazcue/12.png` — 
+- [ ] `propiedades/penthouse-con-terraza-y-vista-en-gazcue-gazcue/14.png` — 
+- [ ] `propiedades/penthouse-con-terraza-y-vista-en-gazcue-gazcue/16.png` — 
+- [ ] `propiedades/penthouse-con-terraza-y-vista-en-gazcue-gazcue/18.png` — 
 
 ### Apartamento Torre Caney
-- [ ] `santo-domingo/torrecaney/1.png` — 
-- [ ] `santo-domingo/torrecaney/2.png` — 
-- [ ] `santo-domingo/torrecaney/3.png` — 
-- [ ] `santo-domingo/torrecaney/4.png` — 
-- [ ] `santo-domingo/torrecaney/5.png` — 
-- [ ] `santo-domingo/torrecaney/6.png` — 
-- [ ] `santo-domingo/torrecaney/7.png` — 
-- [ ] `santo-domingo/torrecaney/8.png` — 
-- [ ] `santo-domingo/torrecaney/9.png` — 
+- [ ] `propiedades/apartamento-torre-caney-anacaona/1.png` — 
+- [ ] `propiedades/apartamento-torre-caney-anacaona/2.png` — 
+- [ ] `propiedades/apartamento-torre-caney-anacaona/3.png` — 
+- [ ] `propiedades/apartamento-torre-caney-anacaona/4.png` — 
+- [ ] `propiedades/apartamento-torre-caney-anacaona/5.png` — 
+- [ ] `propiedades/apartamento-torre-caney-anacaona/6.png` — 
+- [ ] `propiedades/apartamento-torre-caney-anacaona/7.png` — 
+- [ ] `propiedades/apartamento-torre-caney-anacaona/8.png` — 
+- [ ] `propiedades/apartamento-torre-caney-anacaona/9.png` — 
 
 ### Apartamento de Oportunidad en El Pedregal
-- [ ] `santo-domingo/el-pedregal-4/1.png` — 
-- [ ] `santo-domingo/el-pedregal-4/3.png` — 
-- [ ] `santo-domingo/el-pedregal-4/4.png` — 
-- [ ] `santo-domingo/el-pedregal-4/5.png` — 
-- [ ] `santo-domingo/el-pedregal-4/6.png` — 
+- [ ] `propiedades/apartamento-de-oportunidad-en-el-pedregal-el-pedregal/1.png` — 
+- [ ] `propiedades/apartamento-de-oportunidad-en-el-pedregal-el-pedregal/3.png` — 
+- [ ] `propiedades/apartamento-de-oportunidad-en-el-pedregal-el-pedregal/4.png` — 
+- [ ] `propiedades/apartamento-de-oportunidad-en-el-pedregal-el-pedregal/5.png` — 
+- [ ] `propiedades/apartamento-de-oportunidad-en-el-pedregal-el-pedregal/6.png` — 
 
 ### Vivienda Frente al Parque Mirador Sur
-- [ ] `santo-domingo/calletano-germosen-casa/5.png` — 
-- [ ] `santo-domingo/calletano-germosen-casa/4.png` — 
-- [ ] `santo-domingo/calletano-germosen-casa/6.png` — 
-- [ ] `santo-domingo/calletano-germosen-casa/7.png` — 
-- [ ] `santo-domingo/calletano-germosen-casa/8.png` — 
-- [ ] `santo-domingo/calletano-germosen-casa/9.png` — 
+- [ ] `propiedades/vivienda-frente-al-parque-mirador-sur-mirador-sur/5.png` — 
+- [ ] `propiedades/vivienda-frente-al-parque-mirador-sur-mirador-sur/4.png` — 
+- [ ] `propiedades/vivienda-frente-al-parque-mirador-sur-mirador-sur/6.png` — 
+- [ ] `propiedades/vivienda-frente-al-parque-mirador-sur-mirador-sur/7.png` — 
+- [ ] `propiedades/vivienda-frente-al-parque-mirador-sur-mirador-sur/8.png` — 
+- [ ] `propiedades/vivienda-frente-al-parque-mirador-sur-mirador-sur/9.png` — 
 
 ### Apartamento - CIUDAD MODELO (TIPO C)
-- [ ] `santo-domingo/terrazas-del-arroyo-3/3.png` — 
-- [ ] `santo-domingo/terrazas-del-arroyo-3/4.png` — 
-- [ ] `santo-domingo/terrazas-del-arroyo-3/5.png` — 
-- [ ] `santo-domingo/terrazas-del-arroyo-3/9.png` — 
-- [ ] `santo-domingo/terrazas-del-arroyo-3/10.png` — 
+- [ ] `propiedades/apartamento-ciudad-modelo-tipo-c-ciudad-modelo/3.png` — 
+- [ ] `propiedades/apartamento-ciudad-modelo-tipo-c-ciudad-modelo/4.png` — 
+- [ ] `propiedades/apartamento-ciudad-modelo-tipo-c-ciudad-modelo/5.png` — 
+- [ ] `propiedades/apartamento-ciudad-modelo-tipo-c-ciudad-modelo/9.png` — 
+- [ ] `propiedades/apartamento-ciudad-modelo-tipo-c-ciudad-modelo/10.png` — 
 
 ### Apartamento - CIUDAD MODELO (TIPO B)
-- [ ] `santo-domingo/terrazas-del-arroyo-3/7.png` — 
-- [ ] `santo-domingo/terrazas-del-arroyo-3/8.png` — 
-- [ ] `santo-domingo/terrazas-del-arroyo-3/9.png` — 
-- [ ] `santo-domingo/terrazas-del-arroyo-3/10.png` — 
+- [ ] `propiedades/apartamento-ciudad-modelo-tipo-b-ciudad-modelo/7.png` — 
+- [ ] `propiedades/apartamento-ciudad-modelo-tipo-b-ciudad-modelo/8.png` — 
+- [ ] `propiedades/apartamento-ciudad-modelo-tipo-b-ciudad-modelo/9.png` — 
+- [ ] `propiedades/apartamento-ciudad-modelo-tipo-b-ciudad-modelo/10.png` — 
 
 ### Apartamento - CIUDAD MODELO (TIPO A)
-- [ ] `santo-domingo/terrazas-del-arroyo-3/5.png` — 
-- [ ] `santo-domingo/terrazas-del-arroyo-3/6.png` — 
-- [ ] `santo-domingo/terrazas-del-arroyo-3/9.png` — 
-- [ ] `santo-domingo/terrazas-del-arroyo-3/10.png` — 
+- [ ] `propiedades/apartamento-ciudad-modelo-tipo-a-ciudad-modelo/5.png` — 
+- [ ] `propiedades/apartamento-ciudad-modelo-tipo-a-ciudad-modelo/6.png` — 
+- [ ] `propiedades/apartamento-ciudad-modelo-tipo-a-ciudad-modelo/9.png` — 
+- [ ] `propiedades/apartamento-ciudad-modelo-tipo-a-ciudad-modelo/10.png` — 
 
 ### Torre en Gazcue - Frente a Bellas Artes
-- [ ] `santo-domingo/jardines-de-bellas-artes/1.png` — 
-- [ ] `santo-domingo/jardines-de-bellas-artes/4.png` — 
-- [ ] `santo-domingo/jardines-de-bellas-artes/5.png` — 
-- [ ] `santo-domingo/jardines-de-bellas-artes/6.png` — 
-- [ ] `santo-domingo/jardines-de-bellas-artes/7.png` — 
-- [ ] `santo-domingo/jardines-de-bellas-artes/8.png` — 
+- [ ] `propiedades/torre-en-gazcue-frente-a-bellas-artes-gazcue/1.png` — 
+- [ ] `propiedades/torre-en-gazcue-frente-a-bellas-artes-gazcue/4.png` — 
+- [ ] `propiedades/torre-en-gazcue-frente-a-bellas-artes-gazcue/5.png` — 
+- [ ] `propiedades/torre-en-gazcue-frente-a-bellas-artes-gazcue/6.png` — 
+- [ ] `propiedades/torre-en-gazcue-frente-a-bellas-artes-gazcue/7.png` — 
+- [ ] `propiedades/torre-en-gazcue-frente-a-bellas-artes-gazcue/8.png` — 
 
 ### Penthouse AMUEBLADO en San Isidro
-- [ ] `santo-domingo/san-isidro-penthouse-main/1.png` — 
-- [ ] `santo-domingo/san-isidro-penthouse-main/4.png` — 
-- [ ] `santo-domingo/san-isidro-penthouse-main/5.png` — 
-- [ ] `santo-domingo/san-isidro-penthouse-main/6.png` — 
-- [ ] `santo-domingo/san-isidro-penthouse-main/7.png` — 
-- [ ] `santo-domingo/san-isidro-penthouse-main/8.png` — 
+- [ ] `propiedades/penthouse-amueblado-en-san-isidro-san-isidro/1.png` — 
+- [ ] `propiedades/penthouse-amueblado-en-san-isidro-san-isidro/4.png` — 
+- [ ] `propiedades/penthouse-amueblado-en-san-isidro-san-isidro/5.png` — 
+- [ ] `propiedades/penthouse-amueblado-en-san-isidro-san-isidro/6.png` — 
+- [ ] `propiedades/penthouse-amueblado-en-san-isidro-san-isidro/7.png` — 
+- [ ] `propiedades/penthouse-amueblado-en-san-isidro-san-isidro/8.png` — 
 
 ### Vivienda de Lujo - La Julia (2 Niveles)
-- [ ] `santo-domingo/la-julia/1.png` — 
-- [ ] `santo-domingo/la-julia/2.jpg` — 
-- [ ] `santo-domingo/la-julia/3.jpg` — 
-- [ ] `santo-domingo/la-julia/4.jpg` — 
-- [ ] `santo-domingo/la-julia/5.jpg` — 
+- [ ] `propiedades/vivienda-de-lujo-la-julia-2-niveles-la-julia/1.png` — 
+- [ ] `propiedades/vivienda-de-lujo-la-julia-2-niveles-la-julia/2.jpg` — 
+- [ ] `propiedades/vivienda-de-lujo-la-julia-2-niveles-la-julia/3.jpg` — 
+- [ ] `propiedades/vivienda-de-lujo-la-julia-2-niveles-la-julia/4.jpg` — 
+- [ ] `propiedades/vivienda-de-lujo-la-julia-2-niveles-la-julia/5.jpg` — 
 
 ### Proyecto Residencial - Las Américas (SDE)
-- [ ] `santo-domingo/las-americas/1.png` — 
-- [ ] `santo-domingo/las-americas/2.png` — 
-- [ ] `santo-domingo/las-americas/3.png` — 
-- [ ] `santo-domingo/las-americas/4.png` — 
+- [ ] `propiedades/proyecto-residencial-las-americas-sde-las-americas/1.png` — 
+- [ ] `propiedades/proyecto-residencial-las-americas-sde-las-americas/2.png` — 
+- [ ] `propiedades/proyecto-residencial-las-americas-sde-las-americas/3.png` — 
+- [ ] `propiedades/proyecto-residencial-las-americas-sde-las-americas/4.png` — 
 
 ### Apartamento en El Millón
-- [ ] `santo-domingo/el-millon-1/1.png` — 
-- [ ] `santo-domingo/el-millon-1/2.png` — 
-- [ ] `santo-domingo/el-millon-1/3.png` — 
-- [ ] `santo-domingo/el-millon-1/4.png` — 
-- [ ] `santo-domingo/el-millon-1/5.png` — 
-- [ ] `santo-domingo/el-millon-1/6.png` — 
+- [ ] `propiedades/apartamento-en-el-millon-el-millon/1.png` — 
+- [ ] `propiedades/apartamento-en-el-millon-el-millon/2.png` — 
+- [ ] `propiedades/apartamento-en-el-millon-el-millon/3.png` — 
+- [ ] `propiedades/apartamento-en-el-millon-el-millon/4.png` — 
+- [ ] `propiedades/apartamento-en-el-millon-el-millon/5.png` — 
+- [ ] `propiedades/apartamento-en-el-millon-el-millon/6.png` — 
 
 ### Vivienda en Costa Verde - Santo Domingo Oeste
-- [ ] `santo-domingo/costa-verde/1.png` — 
-- [ ] `santo-domingo/costa-verde/2.png` — 
-- [ ] `santo-domingo/costa-verde/3.png` — 
-- [ ] `santo-domingo/costa-verde/4.png` — 
-- [ ] `santo-domingo/costa-verde/5.png` — 
-- [ ] `santo-domingo/costa-verde/6.png` — 
+- [ ] `propiedades/vivienda-en-costa-verde-santo-domingo-oeste-costa-verde/1.png` — 
+- [ ] `propiedades/vivienda-en-costa-verde-santo-domingo-oeste-costa-verde/2.png` — 
+- [ ] `propiedades/vivienda-en-costa-verde-santo-domingo-oeste-costa-verde/3.png` — 
+- [ ] `propiedades/vivienda-en-costa-verde-santo-domingo-oeste-costa-verde/4.png` — 
+- [ ] `propiedades/vivienda-en-costa-verde-santo-domingo-oeste-costa-verde/5.png` — 
+- [ ] `propiedades/vivienda-en-costa-verde-santo-domingo-oeste-costa-verde/6.png` — 
 
 ### Casa - Ciudad Modelo (2 Niveles)
-- [ ] `santo-domingo/ciudad-modelo-casas/1.png` — 
-- [ ] `santo-domingo/ciudad-modelo-casas/2.png` — 
-- [ ] `santo-domingo/ciudad-modelo-casas/3.png` — 
-- [ ] `santo-domingo/ciudad-modelo-casas/4.png` — 
+- [ ] `propiedades/casa-ciudad-modelo-2-niveles-ciudad-modelo/1.png` — 
+- [ ] `propiedades/casa-ciudad-modelo-2-niveles-ciudad-modelo/2.png` — 
+- [ ] `propiedades/casa-ciudad-modelo-2-niveles-ciudad-modelo/3.png` — 
+- [ ] `propiedades/casa-ciudad-modelo-2-niveles-ciudad-modelo/4.png` — 
 
 ### Local Comercial - Distrito Nacional
-- [ ] `santo-domingo/local-comercial-27-febrero/1.png` — 
-- [ ] `santo-domingo/local-comercial-27-febrero/4.png` — 
-- [ ] `santo-domingo/local-comercial-27-febrero/5.png` — 
-- [ ] `santo-domingo/local-comercial-27-febrero/7.png` — 
+- [ ] `propiedades/local-comercial-distrito-nacional-27-de-febrero/1.png` — 
+- [ ] `propiedades/local-comercial-distrito-nacional-27-de-febrero/4.png` — 
+- [ ] `propiedades/local-comercial-distrito-nacional-27-de-febrero/5.png` — 
+- [ ] `propiedades/local-comercial-distrito-nacional-27-de-febrero/7.png` — 
 
 ### Casa en Brisa Oriental - Santo Domingo Este
-- [ ] `santo-domingo/brisa-oriental-casas/2.png` — 
-- [ ] `santo-domingo/brisa-oriental-casas/3.png` — 
-- [ ] `santo-domingo/brisa-oriental-casas/4.png` — 
-- [ ] `santo-domingo/brisa-oriental-casas/5.png` — 
+- [ ] `propiedades/casa-en-brisa-oriental-santo-domingo-este-brisa-oriental/2.png` — 
+- [ ] `propiedades/casa-en-brisa-oriental-santo-domingo-este-brisa-oriental/3.png` — 
+- [ ] `propiedades/casa-en-brisa-oriental-santo-domingo-este-brisa-oriental/4.png` — 
+- [ ] `propiedades/casa-en-brisa-oriental-santo-domingo-este-brisa-oriental/5.png` — 
 
 ### Solar colindante con el Mirador Sur
-- [ ] `solares/solar-mirador-sur-y-jose-contreras/1.png` — 
+- [ ] `propiedades/solar-colindante-con-el-mirador-sur-mirador-sur-av-jose-contreras/1.png` — 
 
 ### Solar con potencial industrial - Punta Caucedo 2
-- [ ] `solares/punta-caucedo-solar-2/1.png` — 
-- [ ] `solares/punta-caucedo-solar-2/2.png` — 
-- [ ] `solares/punta-caucedo-solar-2/3.png` — 
+- [ ] `propiedades/solar-con-potencial-industrial-punta-caucedo-2-punta-caucedo/1.png` — 
+- [ ] `propiedades/solar-con-potencial-industrial-punta-caucedo-2-punta-caucedo/2.png` — 
+- [ ] `propiedades/solar-con-potencial-industrial-punta-caucedo-2-punta-caucedo/3.png` — 
 
 ### Solar con Potencial Industrial – Punta Caucedo
-- [ ] `solares/punta-caucedo/1.png` — 
-- [ ] `solares/punta-caucedo/3.png` — 
-- [ ] `solares/punta-caucedo/4.png` — 
-- [ ] `solares/punta-caucedo/5.png` — 
+- [ ] `propiedades/solar-con-potencial-industrial-punta-caucedo-punta-caucedo/1.png` — 
+- [ ] `propiedades/solar-con-potencial-industrial-punta-caucedo-punta-caucedo/3.png` — 
+- [ ] `propiedades/solar-con-potencial-industrial-punta-caucedo-punta-caucedo/4.png` — 
+- [ ] `propiedades/solar-con-potencial-industrial-punta-caucedo-punta-caucedo/5.png` — 
 
 ### Solar en Autopista Duarte, Pedro Brand
-- [ ] `solares/autopista-duarte-solar/1.png` — 
-- [ ] `solares/autopista-duarte-solar/2.png` — 
+- [ ] `propiedades/solar-en-autopista-duarte-pedro-brand-pedro-brand/1.png` — 
+- [ ] `propiedades/solar-en-autopista-duarte-pedro-brand-pedro-brand/2.png` — 
 
 ### Solares - El Higuero
-- [ ] `solares/solares-en-el-higuero/1.png` — 
-- [ ] `solares/solares-en-el-higuero/2.png` — 
-- [ ] `solares/solares-en-el-higuero/3.png` — 
-- [ ] `solares/solares-en-el-higuero/4.png` — 
-- [ ] `solares/solares-en-el-higuero/5.png` — 
-- [ ] `solares/solares-en-el-higuero/6.png` — 
+- [ ] `propiedades/solares-el-higuero-el-higuero/1.png` — 
+- [ ] `propiedades/solares-el-higuero-el-higuero/2.png` — 
+- [ ] `propiedades/solares-el-higuero-el-higuero/3.png` — 
+- [ ] `propiedades/solares-el-higuero-el-higuero/4.png` — 
+- [ ] `propiedades/solares-el-higuero-el-higuero/5.png` — 
+- [ ] `propiedades/solares-el-higuero-el-higuero/6.png` — 
 
 ### Solar - Sabana Grande de Palenque
-- [ ] `solares/san-cristobal-solar/1.png` — 
+- [ ] `propiedades/solar-sabana-grande-de-palenque-sabana-grande-de-palenque/1.png` — 
 
 ### Solar - Juan Dolio (22,132 m²)
-- [ ] `solares/juan-dolio-solar-3/1.png` — 
+- [ ] `propiedades/solar-juan-dolio-22-132-m-juan-dolio/1.png` — 
 
 ### Solar - Metro Country Club, Juan Dolio
-- [ ] `juan-dolio/juan-dolio-solar-1/1.png` — 
-- [ ] `juan-dolio/juan-dolio-solar-1/2.png` — 
+- [ ] `propiedades/solar-metro-country-club-juan-dolio-metro-country-club/1.png` — 
+- [ ] `propiedades/solar-metro-country-club-juan-dolio-metro-country-club/2.png` — 
 
 ### Solar - Juan Dolio (4 min de Playa Marbella)
-- [ ] `juan-dolio/juan-dolio-solar-1/1.png` — 
+- [ ] `propiedades/solar-juan-dolio-4-min-de-playa-marbella-juan-dolio/1.png` — 
 
 ### Solares - Juan Dolio
-- [ ] `juan-dolio/juan-dolio-solares/1.png` — 
-- [ ] `juan-dolio/juan-dolio-solares/2.png` — 
+- [ ] `propiedades/solares-juan-dolio-juan-dolio/1.png` — 
+- [ ] `propiedades/solares-juan-dolio-juan-dolio/2.png` — 
 
 ### Solar en Buena Vista - La Isabela
-- [ ] `solares/buenavista-solar/1.png` — 
+- [ ] `propiedades/solar-en-buena-vista-la-isabela-buena-vista-la-isabela/1.png` — 
 
 ### Villa amueblada en Ciudad Las Canas, Cap Cana (Punta Cana)
-- [ ] `punta-cana/ciudad-las-canas-cap-cana-casa/1.png` — 
-- [ ] `punta-cana/ciudad-las-canas-cap-cana-casa/2.png` — 
-- [ ] `punta-cana/ciudad-las-canas-cap-cana-casa/3.png` — 
-- [ ] `punta-cana/ciudad-las-canas-cap-cana-casa/4.png` — 
-- [ ] `punta-cana/ciudad-las-canas-cap-cana-casa/5.png` — 
-- [ ] `punta-cana/ciudad-las-canas-cap-cana-casa/6.png` — 
-- [ ] `punta-cana/ciudad-las-canas-cap-cana-casa/7.png` — 
-- [ ] `punta-cana/ciudad-las-canas-cap-cana-casa/8.png` — 
-- [ ] `punta-cana/ciudad-las-canas-cap-cana-casa/9.png` — 
-- [ ] `punta-cana/ciudad-las-canas-cap-cana-casa/10.png` — 
-- [ ] `punta-cana/ciudad-las-canas-cap-cana-casa/11.png` — 
+- [ ] `propiedades/villa-amueblada-en-ciudad-las-canas-cap-cana-punta-cana-ciudad-las-canas/1.png` — 
+- [ ] `propiedades/villa-amueblada-en-ciudad-las-canas-cap-cana-punta-cana-ciudad-las-canas/2.png` — 
+- [ ] `propiedades/villa-amueblada-en-ciudad-las-canas-cap-cana-punta-cana-ciudad-las-canas/3.png` — 
+- [ ] `propiedades/villa-amueblada-en-ciudad-las-canas-cap-cana-punta-cana-ciudad-las-canas/4.png` — 
+- [ ] `propiedades/villa-amueblada-en-ciudad-las-canas-cap-cana-punta-cana-ciudad-las-canas/5.png` — 
+- [ ] `propiedades/villa-amueblada-en-ciudad-las-canas-cap-cana-punta-cana-ciudad-las-canas/6.png` — 
+- [ ] `propiedades/villa-amueblada-en-ciudad-las-canas-cap-cana-punta-cana-ciudad-las-canas/7.png` — 
+- [ ] `propiedades/villa-amueblada-en-ciudad-las-canas-cap-cana-punta-cana-ciudad-las-canas/8.png` — 
+- [ ] `propiedades/villa-amueblada-en-ciudad-las-canas-cap-cana-punta-cana-ciudad-las-canas/9.png` — 
+- [ ] `propiedades/villa-amueblada-en-ciudad-las-canas-cap-cana-punta-cana-ciudad-las-canas/10.png` — 
+- [ ] `propiedades/villa-amueblada-en-ciudad-las-canas-cap-cana-punta-cana-ciudad-las-canas/11.png` — 
 
 ### River Island – Bávaro, Punta Cana
-- [ ] `punta-cana/river-island/1.png` — 
-- [ ] `punta-cana/river-island/8.png` — 
-- [ ] `punta-cana/river-island/9.png` — 
-- [ ] `punta-cana/river-island/10.png` — 
-- [ ] `punta-cana/river-island/11.png` — 
-- [ ] `punta-cana/river-island/12.png` — 
+- [ ] `propiedades/river-island-bavaro-punta-cana-bavaro/1.png` — 
+- [ ] `propiedades/river-island-bavaro-punta-cana-bavaro/8.png` — 
+- [ ] `propiedades/river-island-bavaro-punta-cana-bavaro/9.png` — 
+- [ ] `propiedades/river-island-bavaro-punta-cana-bavaro/10.png` — 
+- [ ] `propiedades/river-island-bavaro-punta-cana-bavaro/11.png` — 
+- [ ] `propiedades/river-island-bavaro-punta-cana-bavaro/12.png` — 
 
 ### POSEIDONIA - Proyecto Cana Bay
-- [ ] `punta-cana/cana-bay-poseidonia-2/2.png` — 
-- [ ] `punta-cana/cana-bay-poseidonia-2/3.png` — 
-- [ ] `punta-cana/cana-bay-poseidonia-2/4.png` — 
-- [ ] `punta-cana/cana-bay-poseidonia-2/5.png` — 
-- [ ] `punta-cana/cana-bay-poseidonia-2/6.png` — 
-- [ ] `punta-cana/cana-bay-poseidonia-2/7.png` — 
-- [ ] `punta-cana/cana-bay-poseidonia-2/8.png` — 
+- [ ] `propiedades/poseidonia-proyecto-cana-bay-cana-bay/2.png` — 
+- [ ] `propiedades/poseidonia-proyecto-cana-bay-cana-bay/3.png` — 
+- [ ] `propiedades/poseidonia-proyecto-cana-bay-cana-bay/4.png` — 
+- [ ] `propiedades/poseidonia-proyecto-cana-bay-cana-bay/5.png` — 
+- [ ] `propiedades/poseidonia-proyecto-cana-bay-cana-bay/6.png` — 
+- [ ] `propiedades/poseidonia-proyecto-cana-bay-cana-bay/7.png` — 
+- [ ] `propiedades/poseidonia-proyecto-cana-bay-cana-bay/8.png` — 
 
 ### Proyecto de Villas - Cap Cana
-- [ ] `punta-cana/cap-cana-proyecto/1.png` — 
-- [ ] `punta-cana/cap-cana-proyecto/2.png` — 
-- [ ] `punta-cana/cap-cana-proyecto/3.png` — 
-- [ ] `punta-cana/cap-cana-proyecto/4.png` — 
+- [ ] `propiedades/proyecto-de-villas-cap-cana-cap-cana/1.png` — 
+- [ ] `propiedades/proyecto-de-villas-cap-cana-cap-cana/2.png` — 
+- [ ] `propiedades/proyecto-de-villas-cap-cana-cap-cana/3.png` — 
+- [ ] `propiedades/proyecto-de-villas-cap-cana-cap-cana/4.png` — 
 
 ### Villa Amueblada - Punta Cana
-- [ ] `punta-cana/punta-cana-village-2/1.png` — 
-- [ ] `punta-cana/punta-cana-village-2/3.png` — 
-- [ ] `punta-cana/punta-cana-village-2/4.png` — 
-- [ ] `punta-cana/punta-cana-village-2/5.png` — 
-- [ ] `punta-cana/punta-cana-village-2/6.png` — 
-- [ ] `punta-cana/punta-cana-village-2/7.png` — 
+- [ ] `propiedades/villa-amueblada-punta-cana-cap-cana/1.png` — 
+- [ ] `propiedades/villa-amueblada-punta-cana-cap-cana/3.png` — 
+- [ ] `propiedades/villa-amueblada-punta-cana-cap-cana/4.png` — 
+- [ ] `propiedades/villa-amueblada-punta-cana-cap-cana/5.png` — 
+- [ ] `propiedades/villa-amueblada-punta-cana-cap-cana/6.png` — 
+- [ ] `propiedades/villa-amueblada-punta-cana-cap-cana/7.png` — 
 
 ### Hotel Boutique - Punta Cana Wyndham Hotels & Resorts
-- [ ] `punta-cana/oceana-hotel-boutique/1.png` — 
-- [ ] `punta-cana/oceana-hotel-boutique/2.png` — 
-- [ ] `punta-cana/oceana-hotel-boutique/3.png` — 
-- [ ] `punta-cana/oceana-hotel-boutique/4.png` — 
-- [ ] `punta-cana/oceana-hotel-boutique/5.png` — 
-- [ ] `punta-cana/oceana-hotel-boutique/6.png` — 
+- [ ] `propiedades/hotel-boutique-punta-cana-wyndham-hotels-resorts-punta-cana/1.png` — 
+- [ ] `propiedades/hotel-boutique-punta-cana-wyndham-hotels-resorts-punta-cana/2.png` — 
+- [ ] `propiedades/hotel-boutique-punta-cana-wyndham-hotels-resorts-punta-cana/3.png` — 
+- [ ] `propiedades/hotel-boutique-punta-cana-wyndham-hotels-resorts-punta-cana/4.png` — 
+- [ ] `propiedades/hotel-boutique-punta-cana-wyndham-hotels-resorts-punta-cana/5.png` — 
+- [ ] `propiedades/hotel-boutique-punta-cana-wyndham-hotels-resorts-punta-cana/6.png` — 
 
 ### Villa - Punta Cana
-- [ ] `punta-cana/deivi-1-3/1.png` — 
-- [ ] `punta-cana/deivi-1-3/6.png` — 
-- [ ] `punta-cana/deivi-1-3/7.png` — 
-- [ ] `punta-cana/deivi-1-3/8.png` — 
-- [ ] `punta-cana/deivi-1-3/9.png` — 
+- [ ] `propiedades/villa-punta-cana-punta-cana/1.png` — 
+- [ ] `propiedades/villa-punta-cana-punta-cana/6.png` — 
+- [ ] `propiedades/villa-punta-cana-punta-cana/7.png` — 
+- [ ] `propiedades/villa-punta-cana-punta-cana/8.png` — 
+- [ ] `propiedades/villa-punta-cana-punta-cana/9.png` — 
 
 ### Villa de Lujo - Cap Cana
-- [ ] `punta-cana/villa-lujo-cap-cana/1.png` — 
-- [ ] `punta-cana/villa-lujo-cap-cana/3.png` — 
-- [ ] `punta-cana/villa-lujo-cap-cana/4.png` — 
-- [ ] `punta-cana/villa-lujo-cap-cana/5.png` — 
+- [ ] `propiedades/villa-de-lujo-cap-cana-cap-cana/1.png` — 
+- [ ] `propiedades/villa-de-lujo-cap-cana-cap-cana/3.png` — 
+- [ ] `propiedades/villa-de-lujo-cap-cana-cap-cana/4.png` — 
+- [ ] `propiedades/villa-de-lujo-cap-cana-cap-cana/5.png` — 
 
 ### Las Terrenas - Playa Bonita (Proyecto Residencial)
-- [ ] `otro/las-terrenas-the-reef/1.png` — 
-- [ ] `otro/las-terrenas-the-reef/5.png` — 
-- [ ] `otro/las-terrenas-the-reef/6.png` — 
-- [ ] `otro/las-terrenas-the-reef/7.png` — 
-- [ ] `otro/las-terrenas-the-reef/8.png` — 
-- [ ] `otro/las-terrenas-the-reef/9.png` — 
-- [ ] `otro/las-terrenas-the-reef/10.png` — 
-- [ ] `otro/las-terrenas-the-reef/11.png` — 
-- [ ] `otro/las-terrenas-the-reef/12.png` — 
+- [ ] `propiedades/las-terrenas-playa-bonita-proyecto-residencial-playa-bonita/1.png` — 
+- [ ] `propiedades/las-terrenas-playa-bonita-proyecto-residencial-playa-bonita/5.png` — 
+- [ ] `propiedades/las-terrenas-playa-bonita-proyecto-residencial-playa-bonita/6.png` — 
+- [ ] `propiedades/las-terrenas-playa-bonita-proyecto-residencial-playa-bonita/7.png` — 
+- [ ] `propiedades/las-terrenas-playa-bonita-proyecto-residencial-playa-bonita/8.png` — 
+- [ ] `propiedades/las-terrenas-playa-bonita-proyecto-residencial-playa-bonita/9.png` — 
+- [ ] `propiedades/las-terrenas-playa-bonita-proyecto-residencial-playa-bonita/10.png` — 
+- [ ] `propiedades/las-terrenas-playa-bonita-proyecto-residencial-playa-bonita/11.png` — 
+- [ ] `propiedades/las-terrenas-playa-bonita-proyecto-residencial-playa-bonita/12.png` — 
 
 ###  Villa Ana - Playa Nueva Romana
-- [ ] `otro/playa-nueva-romana/1.png` — 
-- [ ] `otro/playa-nueva-romana/3.png` — 
-- [ ] `otro/playa-nueva-romana/4.png` — 
-- [ ] `otro/playa-nueva-romana/5.png` — 
-- [ ] `otro/playa-nueva-romana/6.png` — 
-- [ ] `otro/playa-nueva-romana/7.png` — 
-- [ ] `otro/playa-nueva-romana/8.png` — 
-- [ ] `otro/playa-nueva-romana/9.png` — 
+- [ ] `propiedades/villa-ana-playa-nueva-romana-playa-nueva-romana/1.png` — 
+- [ ] `propiedades/villa-ana-playa-nueva-romana-playa-nueva-romana/3.png` — 
+- [ ] `propiedades/villa-ana-playa-nueva-romana-playa-nueva-romana/4.png` — 
+- [ ] `propiedades/villa-ana-playa-nueva-romana-playa-nueva-romana/5.png` — 
+- [ ] `propiedades/villa-ana-playa-nueva-romana-playa-nueva-romana/6.png` — 
+- [ ] `propiedades/villa-ana-playa-nueva-romana-playa-nueva-romana/7.png` — 
+- [ ] `propiedades/villa-ana-playa-nueva-romana-playa-nueva-romana/8.png` — 
+- [ ] `propiedades/villa-ana-playa-nueva-romana-playa-nueva-romana/9.png` — 
 
 ### Apartamento en Cabarete con Vista al Mar
-- [ ] `otro/cabarete/1.png` — 
-- [ ] `otro/cabarete/2.png` — 
-- [ ] `otro/cabarete/3.png` — 
-- [ ] `otro/cabarete/4.png` — 
-- [ ] `otro/cabarete/5.png` — 
-- [ ] `otro/cabarete/6.png` — 
-- [ ] `otro/cabarete/7.png` — 
-- [ ] `otro/cabarete/8.png` — 
+- [ ] `propiedades/apartamento-en-cabarete-con-vista-al-mar-cabarete/1.png` — 
+- [ ] `propiedades/apartamento-en-cabarete-con-vista-al-mar-cabarete/2.png` — 
+- [ ] `propiedades/apartamento-en-cabarete-con-vista-al-mar-cabarete/3.png` — 
+- [ ] `propiedades/apartamento-en-cabarete-con-vista-al-mar-cabarete/4.png` — 
+- [ ] `propiedades/apartamento-en-cabarete-con-vista-al-mar-cabarete/5.png` — 
+- [ ] `propiedades/apartamento-en-cabarete-con-vista-al-mar-cabarete/6.png` — 
+- [ ] `propiedades/apartamento-en-cabarete-con-vista-al-mar-cabarete/7.png` — 
+- [ ] `propiedades/apartamento-en-cabarete-con-vista-al-mar-cabarete/8.png` — 
 
 ## 5. Contexto de mercado por zona (400–600 palabras)
 
@@ -723,7 +743,7 @@ por eso no se genera automáticamente. Entregar a Claude o pegarlo en el
 comentario TODO de cada página.
 
 - [ ] **Los Cacicazgos** (Santo Domingo) — 7 propiedades
-- [ ] **Bella Vista** (Santo Domingo) — 5 propiedades
+- [ ] **Bella Vista** (Santo Domingo) — 6 propiedades
 - [ ] **Ciudad Modelo** (Santo Domingo) — 4 propiedades
 - [ ] **Juan Dolio** (Juan Dolio) — 3 propiedades
 - [ ] **Cap Cana** (Punta Cana) — 3 propiedades
@@ -743,6 +763,8 @@ comentario TODO de cada página.
 Opcional pero útil para búsquedas por cercanía. Google Maps → clic derecho
 sobre el punto → copiar coordenadas.
 
+- [ ] Penthouse frente al mar en Marbella, Juan Dolio — lat: ____ , lng: ____
+- [ ] Apartamento amueblado en alquiler en Bella Vista — lat: ____ , lng: ____
 - [ ] Apartamento amueblado en alquiler en Naco — lat: ____ , lng: ____
 - [ ] Apartamento en venta en Bayahibe — lat: ____ , lng: ____
 - [ ] Apartamento en alquiler en Piantini — lat: ____ , lng: ____

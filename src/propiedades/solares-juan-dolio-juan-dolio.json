@@ -2,6 +2,7 @@
   "slug": "solares-juan-dolio-juan-dolio",
   "orden": 51,
   "datePosted": "2025-08-31",
+  "codigo": "JJ0001",
   "title": "Solares - Juan Dolio",
   "filename": "SolaresJuanDolio2",
   "area": "Juan Dolio",
@@ -21,7 +22,7 @@
   "status": "",
   "updated": "",
   "faq": [],
-  "folder": "juan-dolio/juan-dolio-solares",
+  "folder": "propiedades/solares-juan-dolio-juan-dolio",
   "images": [
     "1.png",
     "2.png"

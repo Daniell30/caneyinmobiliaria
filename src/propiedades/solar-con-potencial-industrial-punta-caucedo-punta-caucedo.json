@@ -2,6 +2,7 @@
   "slug": "solar-con-potencial-industrial-punta-caucedo-punta-caucedo",
   "orden": 44,
   "datePosted": "2025-08-31",
+  "codigo": "SP0001",
   "title": "Solar con Potencial Industrial – Punta Caucedo",
   "filename": "PuntaCaucedoSolar",
   "area": "Solares",
@@ -21,7 +22,7 @@
   "status": "",
   "updated": "",
   "faq": [],
-  "folder": "solares/punta-caucedo",
+  "folder": "propiedades/solar-con-potencial-industrial-punta-caucedo-punta-caucedo",
   "images": [
     "1.png",
     "3.png",

@@ -2,6 +2,7 @@
   "slug": "villa-de-lujo-cap-cana-cap-cana",
   "orden": 60,
   "datePosted": "2025-08-31",
+  "codigo": "PC0001",
   "title": "Villa de Lujo - Cap Cana",
   "filename": "CapCanaVillaLujo",
   "area": "Punta Cana",
@@ -21,7 +22,7 @@
   "status": "",
   "updated": "",
   "faq": [],
-  "folder": "punta-cana/villa-lujo-cap-cana",
+  "folder": "propiedades/villa-de-lujo-cap-cana-cap-cana",
   "images": [
     "1.png",
     "3.png",

@@ -2,6 +2,7 @@
   "slug": "local-comercial-distrito-nacional-27-de-febrero",
   "orden": 40,
   "datePosted": "2025-10-10",
+  "codigo": "SF0001",
   "title": "Local Comercial - Distrito Nacional",
   "filename": "LocalComercialDistritoNacional",
   "area": "Santo Domingo",
@@ -21,7 +22,7 @@
   "status": "",
   "updated": "",
   "faq": [],
-  "folder": "santo-domingo/local-comercial-27-febrero",
+  "folder": "propiedades/local-comercial-distrito-nacional-27-de-febrero",
   "images": [
     "1.png",
     "4.png",

@@ -2,6 +2,7 @@
   "slug": "apartamento-en-alquiler-en-av-enriquillo-los-cacicazgos",
   "orden": 6,
   "datePosted": "2026-08-22",
+  "codigo": "SC0011",
   "title": "Apartamento en alquiler en Av. Enriquillo",
   "filename": "ApartamentoAvEnriquilloAlquiler",
   "area": "Santo Domingo",
@@ -21,7 +22,7 @@
   "status": "",
   "updated": "",
   "faq": [],
-  "folder": "santo-domingo/av-enriquillo-alquiler",
+  "folder": "propiedades/apartamento-en-alquiler-en-av-enriquillo-los-cacicazgos",
   "images": [
     "1.png",
     "2.png",

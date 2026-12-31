@@ -50,6 +50,10 @@ module.exports = function (eleventyConfig) {
   // Ensure contact page images are available at site root: /caneycontactpics/...
   eleventyConfig.addPassthroughCopy({ "src/caneycontactpics": "caneycontactpics" });
 
+  // Panel /admin (Sveltia CMS): admin/index.html is a plain template; its
+  // config.yml is copied as-is.
+  eleventyConfig.addPassthroughCopy("src/admin/config.yml");
+
   // ---------------- After the build ----------------
   // Warn (never fail) when a URL published in production disappears without
   // a redirect, e.g. an edited slug. Runs only on Netlify.

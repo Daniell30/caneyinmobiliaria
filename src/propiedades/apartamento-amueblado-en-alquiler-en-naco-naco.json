@@ -2,6 +2,7 @@
   "slug": "apartamento-amueblado-en-alquiler-en-naco-naco",
   "orden": 1,
   "datePosted": "2026-10-02",
+  "codigo": "SN0001",
   "title": "Apartamento amueblado en alquiler en Naco",
   "filename": "ApartamentoNacoAmuebladoAlquiler",
   "area": "Santo Domingo",
@@ -21,7 +22,7 @@
   "status": "",
   "updated": "",
   "faq": [],
-  "folder": "santo-domingo/alquiler-naco-amueblado",
+  "folder": "propiedades/apartamento-amueblado-en-alquiler-en-naco-naco",
   "images": [
     "1.png",
     "2.png",
