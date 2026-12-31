@@ -68,6 +68,9 @@ collections:
     summary: "{{codigo}} · {{title}}"
     sortable_fields: [datePosted, codigo, title, orden]
     preview_path: "{{slug}}"
+    # Las redirecciones las genera el build; sin esto Sveltia podría añadir un
+    # campo "aliases" a los archivos.
+    aliases_field: false
     fields:
       - &slug
         name: slug
@@ -213,7 +216,9 @@ collections:
         multiple: true
         # Cada propiedad guarda sus fotos en su propia carpeta; en el archivo
         # queda sólo el nombre de cada foto. La primera es la principal.
-        media_folder: /src/css/images-caney/propiedades/{{slug}}
+        # La ruta es relativa (../) a propósito: con una absoluta, Sveltia
+        # reutiliza una foto idéntica de otra propiedad en vez de subir la copia.
+        media_folder: ../css/images-caney/propiedades/{{slug}}
         public_folder: ""
         hint: La primera foto es la principal. Usa las JPG de la carpeta WEBPAGE (pesan mucho menos que las PNG).
       - &description
