@@ -68,8 +68,21 @@ No borres la propiedad: ábrela, en **Estado** elige *Vendido*, *Reservado* o
 *Alquilado*, guarda y publica. La ficha sigue en línea con su estado. (Vacío =
 Disponible.)
 
-El panel no permite borrar propiedades. Si de verdad hay que quitar una,
-pídelo al administrador.
+## Borrar o descartar
+
+- **Descartar cambios** de una propiedad publicada que aún no has publicado:
+  en la página de flujo de trabajo, **Descartar cambios** (*Discard Changes*). La propiedad queda
+  como estaba en el sitio.
+- **Borrar un borrador nuevo** que nunca se publicó: **Eliminar** (*Delete*). Se quita por
+  completo.
+- **Borrar una propiedad publicada**: ábrela → menú de los tres puntos →
+  **Eliminar**. Queda como «pendiente» y **sigue en el sitio hasta que publiques
+  ese borrado**; antes de eso puedes cancelarlo.
+
+Borrar una propiedad publicada hace que su página deje de existir: los enlaces
+compartidos y Google llegarán a «no encontrada». Si se vendió o alquiló, es
+mejor cambiar su **Estado**. Antes de borrar **Las Terrenas - Playa Bonita**,
+avisa al administrador: una imagen de la portada enlaza a su página.
 
 ## Poseidonia (Cana Bay)
 

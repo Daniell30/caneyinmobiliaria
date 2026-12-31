@@ -54,9 +54,9 @@ collections:
     folder: src/propiedades
     extension: json
     format: json
-    # Las propiedades no se borran desde el panel: se marcan como Vendida o
-    # Alquilada. Duplicar copiaría el slug y el código de otra propiedad.
-    delete: false
+    # Borrar está permitido (sirve para descartar borradores). Una propiedad ya
+    # publicada sigue en el sitio hasta que se publica su borrado. Duplicar no:
+    # copiaría el slug y el código de otra propiedad.
     duplicate: false
     slug:
       template: "{{title}}-{{sector}}"
