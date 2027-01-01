@@ -33,7 +33,7 @@ const compartir = src => transform(src, "w=1200&fm=jpg&q=80");
 // Si la versión liviana falla (o el sitio corre fuera de Netlify), el
 // navegador carga el original, que va en data-original. No puede repetirse:
 // después del cambio la dirección ya no contiene /.netlify/images.
-const RESPALDO = `onerror="if(this.dataset.original&amp;&amp;this.src.indexOf('${CDN}')>-1){this.removeAttribute('srcset');this.src=this.dataset.original}"`;
+const RESPALDO = `onerror="if(this.dataset.original&amp;&amp;this.src.includes('${CDN}')){this.removeAttribute('srcset');this.src=this.dataset.original}"`;
 
 // Ancho real de la tarjeta en santodomingoinmuebles.css: 1 columna hasta
 // 820 px, 2 hasta 1100 px, 3 en adelante.
