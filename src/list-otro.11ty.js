@@ -2,6 +2,7 @@
 const { loadProperties, publicFields } = require("./_utils/catalogo");
 const { sectorPages, operationOf } = require("./_utils/sectors");
 const { priceParts } = require("./_utils/price");
+const { portada } = require("./_utils/fotos");
 
 const PER_PAGE = 20;
 
@@ -82,8 +83,7 @@ module.exports = class {
     const priceNum = s => Number(String(s || "").replace(/[^\d.]/g, "") || 0);
 
     // SSR cards (SEO / no-JS)
-    const cards = pageItems.map(p => {
-      const img = (p.images && p.images[0]) || "";
+    const cards = pageItems.map((p, i) => {
       const sector = p.sector || "";
       const typeLabel = Array.isArray(p.type) ? p.type.join(", ") : (p.type || "");
       const typeData = (Array.isArray(p.type) ? p.type : [p.type || ""])
@@ -98,7 +98,7 @@ module.exports = class {
              data-sector="${String(sector).toLowerCase()}"
              data-type="${typeData}"
              data-operation="${operationOf(p)}">
-          <img src="/css/images-caney/${p.folder}/${img}" alt="${p.title}" class="property-image">
+          ${portada(p, { lazy: i >= 3 })}
           <div class="property-info">
             ${pp.main ? `<p class="card-price">${pp.main}</p>` : ""}
             ${op === "alquiler" ? `<p class="card-op">Alquiler</p>` : ""}
@@ -126,6 +126,7 @@ module.exports = class {
     const ALL_FOR_CLIENT = all.map(p => ({
       ...publicFields(p),
       _href: `/${p.slug}`,
+      _foto: portada(p),
       _priceNum: priceNum(p.price),
       _operation: operationOf(p),
       _priceMain: priceParts(p.price).main,
@@ -248,7 +249,6 @@ module.exports = class {
     }
 
     function cardHTML(p){
-      const img = (p.images && p.images[0]) || "";
       const typeLabel = Array.isArray(p.type) ? p.type.join(", ") : (p.type || "");
       return \`
         <div class="property-item"
@@ -256,7 +256,7 @@ module.exports = class {
              data-sector="\${lower(p.sector)}"
              data-type="\${p._typeListLower.join('|')}"
              data-operation="\${p._operation}">
-          <img src="/css/images-caney/\${p.folder}/\${img}" alt="\${p.title}" class="property-image">
+          \${p._foto}
           <div class="property-info">
             \${p._priceMain ? \`<p class="card-price">\${p._priceMain}</p>\` : ""}
             \${p._operation === "alquiler" ? \`<p class="card-op">Alquiler</p>\` : ""}

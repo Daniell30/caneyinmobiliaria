@@ -4,6 +4,7 @@ const path = require("path");
 const slugify = require("./_utils/slugify");
 const { sectorPageFor } = require("./_utils/sectors");
 const { loadProperties } = require("./_utils/catalogo");
+const fotos = require("./_utils/fotos");
 const site = JSON.parse(fs.readFileSync(path.join(__dirname, "_data", "site.json"), "utf-8"));
 const listingDates = JSON.parse(fs.readFileSync(path.join(__dirname, "_data", "listing_dates.json"), "utf-8"));
 
@@ -184,12 +185,13 @@ module.exports = class {
   }
 
   render({ p }) {
-    const base = `/css/images-caney/${S(p.folder)}/`;
-    const first = (p.images && p.images[0]) ? S(p.images[0]) : "";
-    const imageSources = (p.images || []).map((img) => `${base}${S(img)}`);
-    const preloadLinks = imageSources
+    // Originales (JSON-LD y respaldo) y sus versiones livianas (lo que se ve).
+    const imageSources = (p.images || []).map((img) => fotos.original(p, img));
+    const largeSources = imageSources.map(fotos.grande);
+    const attr = fotos.esc;
+    const preloadLinks = largeSources
       .slice(0, 1)
-      .map((src) => `<link rel="preload" as="image" href="${src}" fetchpriority="high">`)
+      .map((src) => `<link rel="preload" as="image" href="${attr(src)}" fetchpriority="high">`)
       .join("\n  ");
     // Real src on every thumbnail: most AI/search crawlers do not run JS,
     // so placeholder-src images are invisible to them. Native lazy loading
@@ -197,14 +199,14 @@ module.exports = class {
     // TODO-content.md — do not invent room descriptions here.)
     const thumbs = imageSources
       .map((src, index) => {
-        return `<img src="${src}" data-full="${src}" alt="Vista ${index + 1} de ${S(p.title)}" class="thumbnail-image${index === 0 ? " is-active" : ""}" loading="lazy" decoding="async" fetchpriority="low" onclick="swapImage(this)">`;
+        return `<img src="${attr(fotos.miniatura(src))}" data-full="${attr(largeSources[index])}" data-original="${attr(src)}" alt="Vista ${index + 1} de ${S(p.title)}" class="thumbnail-image${index === 0 ? " is-active" : ""}" loading="lazy" decoding="async" fetchpriority="low" onclick="swapImage(this)" ${fotos.RESPALDO}>`;
       })
       .join("\n          ");
 
     const pageSlug = S(p.slug);
     const permalink = `${pageSlug}.html`;
 
-    const primaryImg = (p.images && p.images[0]) ? `/css/images-caney/${S(p.folder)}/${S(p.images[0])}` : S(site.logo);
+    const primaryImg = (p.images && p.images[0]) ? fotos.compartir(imageSources[0]) : S(site.logo);
     const canonical  = new URL(pageSlug, S(site.url)).toString(); // extensionless canonical form
     const imgAbs     = new URL(primaryImg, S(site.url)).toString();
 
@@ -390,7 +392,7 @@ module.exports = class {
   <meta property="og:title" content="${S(p.title)} — ${S(p.location)}">
   <meta property="og:description" content="${desc}">
   <meta property="og:url" content="${canonical}">
-  <meta property="og:image" content="${imgAbs}">
+  <meta property="og:image" content="${attr(imgAbs)}">
   <link rel="alternate" hreflang="${S(site.lang)}" href="${canonical}">
 
   <script type="application/ld+json">
@@ -404,7 +406,7 @@ ${schemaJson}
     <div class="property-container">
       <div class="property-gallery">
         <div class="featured-image-shell">
-          <img id="featuredImage" src="${base}${first}" alt="${S(p.title)}" class="featured-image" loading="eager" decoding="async" fetchpriority="high" data-current="${base}${first}">
+          <img id="featuredImage" src="${attr(largeSources[0])}" alt="${S(p.title)}" class="featured-image" loading="eager" decoding="async" fetchpriority="high" data-current="${attr(largeSources[0])}" data-original="${attr(imageSources[0])}" ${fotos.RESPALDO}>
         </div>
         <div class="property-thumbnails">
           ${thumbs}
@@ -436,7 +438,7 @@ ${schemaJson}
   </footer>
 
   <script>
-    const gallerySources = ${JSON.stringify(imageSources)};
+    const gallerySources = ${JSON.stringify(largeSources)};
 
     function preloadImage(src, priority) {
       if (!src) return Promise.resolve();
@@ -473,6 +475,8 @@ ${schemaJson}
       gallery && gallery.classList.add('is-loading');
 
       preloadImage(src, 'high').then(() => {
+        // El respaldo de la foto principal tiene que ser el de la foto nueva.
+        featured.dataset.original = target?.dataset?.original || '';
         featured.src = src;
         featured.dataset.current = src;
         markActiveThumbnail(src);

@@ -8,6 +8,7 @@ const { operationOf } = require("./_utils/sectors");
 const { loadProperties } = require("./_utils/catalogo");
 const { searchSection, esc } = require("./_utils/search");
 const { priceParts } = require("./_utils/price");
+const { portada } = require("./_utils/fotos");
 const site = JSON.parse(fs.readFileSync(path.join(__dirname, "_data", "site.json"), "utf-8"));
 
 const S = v => String(v ?? "");
@@ -32,8 +33,6 @@ module.exports = class {
     )].sort((a, b) => a.localeCompare(b, "es"));
 
     const cards = props.map((p) => {
-      const img = (p.images && p.images[0])
-        ? `/css/images-caney/${S(p.folder)}/${S(p.images[0])}` : S(site.logo);
       const tipos = (Array.isArray(p.type) ? p.type : [p.type]).map(t => norm(t)).filter(Boolean);
       const tipoLabel = Array.isArray(p.type) ? p.type.join(", ") : S(p.type);
       const size = Array.isArray(p.size) ? p.size.join(" / ") : S(p.size);
@@ -44,7 +43,7 @@ module.exports = class {
                  data-tipo="${esc(tipos.join("|"))}"
                  data-operation="${esc(operationOf(p))}"
                  data-area="${esc(norm(p.area))}">
-          <img src="${img}" alt="${esc(p.title)}" class="property-image" loading="lazy" decoding="async">
+          ${portada(p)}
           <div class="property-info">
             ${pp.main ? `<p class="card-price">${esc(pp.main)}</p>` : ""}
             ${operationOf(p) === "alquiler" ? `<p class="card-op">Alquiler</p>` : ""}

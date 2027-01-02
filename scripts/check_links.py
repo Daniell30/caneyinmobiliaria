@@ -24,6 +24,9 @@ What it does:
     stat in dir mode, HTTP status < 400 in URL mode).
   - Prints every failure with source file, line number and the raw value;
     exits non-zero on any failure.
+  - Photo transforms (/.netlify/images?url=/css/...): in URL mode requests the
+    transform itself AND the original photo it points to; in dir mode only the
+    original can be checked (the transform exists only on Netlify).
   - Naming audit: flags any referenced internal path containing a literal
     space, %20, parenthesis, or uppercase letter. Informational by default;
     --strict-naming makes violations fail the run (enable after Phase 1).
@@ -33,6 +36,7 @@ What it does:
 """
 
 import argparse
+import html
 import os
 import posixpath
 import re
@@ -42,6 +46,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
 
 CANONICAL_HOSTS = {"caneyinmobiliaria.com", "www.caneyinmobiliaria.com"}
 SKIP_SCHEMES = ("mailto:", "tel:", "javascript:", "data:")
@@ -58,7 +63,20 @@ META_IMG_RE = re.compile(
 )
 CSS_URL_RE = re.compile(r"""url\(\s*(?:'([^']*)'|"([^"]*)"|([^'")]+))\s*\)""")
 
+IMAGE_CDN = "/.netlify/images"
+WORKERS = 12  # parallel requests in URL mode
+
 NAMING_BAD = re.compile(r"[ ()]|%20|[A-Z]")
+
+
+def split_transform(ref):
+    """Netlify Image CDN ref -> (site-absolute transform URL, original photo
+    path); (None, ref) for any other ref."""
+    p = urllib.parse.urlparse(html.unescape(ref.strip()))
+    if p.path != IMAGE_CDN or (p.scheme and p.hostname not in CANONICAL_HOSTS):
+        return None, ref
+    source = urllib.parse.parse_qs(p.query).get("url", [""])[0]
+    return f"{p.path}?{p.query}", urllib.parse.quote(source)
 
 
 def is_external(ref):
@@ -161,7 +179,7 @@ def run_dir_mode(root):
         page_dir = "/" + os.path.dirname(rel).replace(os.sep, "/")
         text = open(src_file, encoding="utf-8", errors="replace").read()
         for lineno, raw in extract_refs(text, src_file.lower().endswith(".css")):
-            site_path = normalize(raw, page_dir)
+            site_path = normalize(split_transform(raw)[1], page_dir)
             if site_path is None:
                 continue
             if NAMING_BAD.search(site_path):
@@ -239,6 +257,23 @@ def run_url_mode(base):
     else:
         print(f"note: sitemap.xml returned {st}; crawling from / only")
 
+    # Request every page, then every distinct reference, in parallel; the loop
+    # below reads the results from `texts` and `cache` and builds the report.
+    pages = list(dict.fromkeys(queue))
+    with ThreadPoolExecutor(WORKERS) as pool:
+        texts = dict(zip(pages, pool.map(
+            lambda pg: fetch_text(base + urllib.parse.quote(pg)), pages)))
+        urls = set()
+        for pg, (text, _) in texts.items():
+            for _, raw in extract_refs(text, False):
+                transform, source = split_transform(raw)
+                if transform:
+                    urls.add(base + transform)
+                site_path = normalize(source, posixpath.dirname(pg) or "/")
+                if site_path is not None:
+                    urls.add(base + urllib.parse.quote(site_path))
+        list(pool.map(lambda u: http_status(u, cache), sorted(urls)))
+
     css_seen = set()
     while queue and len(seen_pages) < 500:
         page = queue.pop(0)
@@ -246,13 +281,18 @@ def run_url_mode(base):
             continue
         seen_pages.add(page)
         page_url = base + urllib.parse.quote(page)
-        text, st = fetch_text(page_url)
+        text, st = texts.get(page) or fetch_text(page_url)
         if st >= 400 or st < 0:
             failures.append((page, 0, f"(page itself returned HTTP {st})"))
             continue
         page_dir = posixpath.dirname(page) or "/"
         for lineno, raw in extract_refs(text, False):
-            site_path = normalize(raw, page_dir)
+            transform, source = split_transform(raw)
+            if transform:
+                tstatus = http_status(base + transform, cache)
+                if tstatus >= 400 or tstatus < 0:
+                    failures.append((page, lineno, f"{raw}  [HTTP {tstatus}]"))
+            site_path = normalize(source, page_dir)
             if site_path is None:
                 continue
             if NAMING_BAD.search(site_path):
@@ -274,7 +314,9 @@ def run_url_mode(base):
                         cstatus = http_status(base + urllib.parse.quote(cpath), cache)
                         if cstatus >= 400 or cstatus < 0:
                             failures.append((site_path, cl, f"{cref}  [HTTP {cstatus}]"))
-    print(f"Crawled {len(seen_pages)} pages, {len(css_seen)} stylesheets\n")
+    transforms = sum(1 for u in cache if IMAGE_CDN + "?" in u)
+    print(f"Crawled {len(seen_pages)} pages, {len(css_seen)} stylesheets, "
+          f"{len(cache)} references ({transforms} photo transforms)\n")
     return failures, [], naming
 
 

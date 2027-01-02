@@ -8,6 +8,7 @@ const path = require("path");
 const { sectorPages, operationOf } = require("./_utils/sectors");
 const { loadProperties } = require("./_utils/catalogo");
 const { priceParts } = require("./_utils/price");
+const { portada } = require("./_utils/fotos");
 const site = JSON.parse(fs.readFileSync(path.join(__dirname, "_data", "site.json"), "utf-8"));
 
 const S = v => String(v ?? "");
@@ -46,11 +47,9 @@ module.exports = class {
     }).join("\n              ");
 
     const cards = items.map((p) => {
-      const img = (p.images && p.images[0])
-        ? `/css/images-caney/${S(p.folder)}/${S(p.images[0])}` : S(site.logo);
       const pp = priceParts(p.price);
       return `<article class="property-item">
-          <img src="${img}" alt="${esc(p.title)}" class="property-image" loading="lazy" decoding="async">
+          ${portada(p)}
           <div class="property-info">
             ${pp.main ? `<p class="card-price">${esc(pp.main)}</p>` : ""}
             ${operationOf(p) === "alquiler" ? `<p class="card-op">Alquiler</p>` : ""}
